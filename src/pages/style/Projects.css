@@ -596,6 +596,42 @@
   left: 79%;
 }
 
+.map-marker.vietnam {
+  top: 36%;
+  left: 66%;
+}
+
+.map-marker.philippines {
+  top: 44%;
+  left: 71%;
+}
+
+.map-marker.indonesia {
+  top: 61%;
+  left: 68%;
+}
+
+.map-marker.bangladesh {
+  top: 37%;
+  left: 58.5%;
+}
+
+.map-marker.maldives {
+  top: 55%;
+  left: 52%;
+}
+
+.map-marker.madagascar {
+  top: 74%;
+  left: 36%;
+}
+
+/* Label on the left of the dot; the dot stays at the same left% anchor */
+.map-marker.label-left {
+  flex-direction: row-reverse;
+  transform: translateX(calc(-100% + 18px));
+}
+
 @keyframes markerPulse {
   0% {
     transform: scale(0.7);

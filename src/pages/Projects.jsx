@@ -6,6 +6,21 @@ import "./style/Projects.css";
 import Hero from "../assets/project/hero-bg.jpg";
 import WorldMap from "../assets/project/asia_map.png";
 
+// Countries shown on the map. Positions are set in Projects.css (.map-marker.<className>).
+// labelLeft puts the label on the left of the dot to avoid overlapping neighbours.
+const MAP_MARKERS = [
+  { country: "Nepal", className: "nepal" },
+  { country: "Bangladesh", className: "bangladesh", labelLeft: true },
+  { country: "Maldives", className: "maldives", labelLeft: true },
+  { country: "Cambodia", className: "cambodia", labelLeft: true },
+  { country: "Vietnam", className: "vietnam" },
+  { country: "Philippines", className: "philippines" },
+  { country: "Malaysia", className: "malaysia" },
+  { country: "Indonesia", className: "indonesia" },
+  { country: "Japan", className: "japan" },
+  { country: "Madagascar", className: "madagascar" },
+];
+
 export default function Projects() {
   const [activeCountry, setActiveCountry] = useState("All");
   const [activeYear, setActiveYear] = useState("All");
@@ -122,53 +137,20 @@ export default function Projects() {
                 />
 
                 {/* markers */}
-                <button
-                  type="button"
-                  className={`map-marker cambodia ${
-                    activeCountry === "Cambodia" ? "active" : ""
-                  }`}
-                  onClick={() => setActiveCountry("Cambodia")}
-                  aria-label="Cambodia projects"
-                >
-                  <span className="marker-dot"></span>
-                  <span className="marker-label">Cambodia</span>
-                </button>
-
-                <button
-                  type="button"
-                  className={`map-marker nepal ${
-                    activeCountry === "Nepal" ? "active" : ""
-                  }`}
-                  onClick={() => setActiveCountry("Nepal")}
-                  aria-label="Nepal projects"
-                >
-                  <span className="marker-dot"></span>
-                  <span className="marker-label">Nepal</span>
-                </button>
-
-                <button
-                  type="button"
-                  className={`map-marker malaysia ${
-                    activeCountry === "Malaysia" ? "active" : ""
-                  }`}
-                  onClick={() => setActiveCountry("Malaysia")}
-                  aria-label="Malaysia projects"
-                >
-                  <span className="marker-dot"></span>
-                  <span className="marker-label">Malaysia</span>
-                </button>
-
-                <button
-                  type="button"
-                  className={`map-marker japan ${
-                    activeCountry === "Japan" ? "active" : ""
-                  }`}
-                  onClick={() => setActiveCountry("Japan")}
-                  aria-label="Japan projects"
-                >
-                  <span className="marker-dot"></span>
-                  <span className="marker-label">Japan</span>
-                </button>
+                {MAP_MARKERS.map(({ country, className, labelLeft }) => (
+                  <button
+                    key={country}
+                    type="button"
+                    className={`map-marker ${className}${
+                      labelLeft ? " label-left" : ""
+                    }${activeCountry === country ? " active" : ""}`}
+                    onClick={() => setActiveCountry(country)}
+                    aria-label={`${country} projects`}
+                  >
+                    <span className="marker-dot"></span>
+                    <span className="marker-label">{country}</span>
+                  </button>
+                ))}
               </div>
             </div>
 
