@@ -355,6 +355,7 @@ export default function KankaiRiver() {
           </div>
         </div>
       </section>
+      
 
       {selectedImage && (
         <div className="lightbox" onClick={() => setSelectedImage(null)}>

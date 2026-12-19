@@ -32,7 +32,7 @@ const TEAM_MEMBERS = [
     image: member3Photo,
     name: "Chheng Por Y",
     role: "Research Member",
-    education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
+    education: "M.Eng. in Civil Engineering, The University of Tokyo, Cambodia",
     bio: "Specialized in hydrology, flood analysis, water resources engineering, hydropower planning, GIS, remote sensing, and machine learning applications for water systems.",
   },
 
