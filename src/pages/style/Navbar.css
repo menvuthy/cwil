@@ -53,6 +53,10 @@
   max-width: 80px;
   min-height: 80px;
   object-fit: contain;
+  /* CWIL.svg is transparent with black text, so give it a white tile on the dark navbar */
+  background: #ffffff;
+  padding: 4px;
+  box-sizing: border-box;
 }
 
 .nav-logo-text {

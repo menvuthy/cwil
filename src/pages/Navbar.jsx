@@ -1,7 +1,7 @@
 ﻿import React, { useEffect, useState } from "react";
 import { NavLink, Link } from "react-router-dom";
 import "./style/Navbar.css";
-import logo from "../assets/CWIL-logo-whitebg.png";
+import logo from "../assets/CWIL.svg";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);

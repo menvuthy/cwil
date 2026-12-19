@@ -4,7 +4,7 @@ import HeroSlider from "./HeroSlider";
 import { useEffect } from "react";
 import { FEATURED_PROJECTS } from "./data/featured_projects";
 import { NEWS } from "./data/articles";
-import cwilImage from "../assets/CWIL-logo-whitebg.png";
+import cwilImage from "../assets/CWIL.svg";
 import sloganImage from "../assets/home-bg/slogan.png";
 import purposeImage from "../assets/home-bg/flood_pursat.jpg";
 
