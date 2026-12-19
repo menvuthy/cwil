@@ -1,12 +1,20 @@
-import fieldImage_0 from "../../assets/research/field/field_0.png";
-import fieldImage_1 from "../../assets/research/field/field_1.png";
-import fieldImage_2 from "../../assets/research/field/field_2.png";
-import fieldImage_3 from "../../assets/research/field/field_3.png";
-import fieldImage_4 from "../../assets/research/field/field_4.png";
-import fieldImage_5 from "../../assets/research/field/field_5.png";
-import fieldImage_6 from "../../assets/research/field/field_6.png";
-import fieldImage_7 from "../../assets/research/field/field_7.png";
-import fieldImage_9 from "../../assets/research/field/field_9.png";
+// List thumbnails (also used for social-share images and Related Projects cards)
+import imgKankai from "../../assets/home-bg-2.jpg";
+import imgReservoir from "../../assets/research/field/field_3.png";
+import imgDam from "../../assets/research/field/field_4.png";
+import imgClimateProjection from "../../assets/research/field/field_5.png";
+import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
+import imgRrcipFloodMap from "../../assets/research/field/field_0.png";
+import imgBridgeHydraulics from "../../assets/research/field/field_2.png";
+import imgGisLayers from "../../assets/research/field/field_9.png";
+import imgEra5Temperature from "../../assets/project/field_2.png";
+import imgDataNetwork from "../../assets/home-bg/contact.jpg";
+import imgDischarge from "../../assets/home-bg/purpose/data.png";
+import imgSatellite from "../../assets/research/field/field_6.png";
+import imgSatelliteAnalysis from "../../assets/research/hero-banner.png";
+import imgCnn from "../../assets/research/field/field_7.png";
+import imgGravelRiver from "../../assets/home-bg.jpg";
+import imgPursatFloodMap from "../../assets/home-bg/purpose/flood_map.png";
 
 import KankaiRiver from "../ProjectCard/KankaiRiver";
 import SarawakHydropower from "../ProjectCard/SarawakHydropower";
@@ -37,7 +45,7 @@ export const PROJECTS = [
     year: "2026",
     theme: "River Morphology",
     type: "Research",
-    image: fieldImage_0,
+    image: imgKankai,
     desc: "Long-term satellite-based analysis of river migration, erosion, deposition, and sediment dynamics.",
   },
   {
@@ -48,7 +56,7 @@ export const PROJECTS = [
     year: "2026",
     theme: "Hydropower",
     type: "Feasibility Study",
-    image: fieldImage_4,
+    image: imgReservoir,
     desc: "GIS- and Python-based screening of run-of-river hydropower sites in the Balui River Basin.",
   },
   {
@@ -59,7 +67,7 @@ export const PROJECTS = [
     year: "2025",
     theme: "Hydropower",
     type: "Consulting",
-    image: fieldImage_1,
+    image: imgDam,
     desc: "Nationwide GIS inventory of run-of-river, reservoir, and pumped-storage sites of 100 MW or more.",
   },
   {
@@ -70,7 +78,7 @@ export const PROJECTS = [
     year: "2025",
     theme: "Hydropower",
     type: "Consulting",
-    image: fieldImage_2,
+    image: imgClimateProjection,
     desc: "Hydrological and climate change assessment of four run-of-river hydropower plants in Son La.",
   },
   {
@@ -81,7 +89,7 @@ export const PROJECTS = [
     year: "2025",
     theme: "Flood Modeling",
     type: "Consulting",
-    image: fieldImage_3,
+    image: imgSatelliteRain,
     desc: "Satellite rainfall bias correction and HEC-HMS flood hydrology of the Citarum River Basin under climate change.",
   },
   {
@@ -92,7 +100,7 @@ export const PROJECTS = [
     year: "2024",
     theme: "Flood & Drainage",
     type: "Consulting",
-    image: fieldImage_5,
+    image: imgRrcipFloodMap,
     desc: "Climate-resilient drainage design for 38 rural roads and over 1,200 culverts in the Tonle Sap region.",
   },
   {
@@ -103,7 +111,7 @@ export const PROJECTS = [
     year: "2024",
     theme: "River Engineering",
     type: "Consulting",
-    image: fieldImage_6,
+    image: imgBridgeHydraulics,
     desc: "Design flood, hydraulic, scour, and satellite-based river morphology analysis for a bridge on a degrading river.",
   },
   {
@@ -114,7 +122,7 @@ export const PROJECTS = [
     year: "2024",
     theme: "Irrigation",
     type: "Consulting",
-    image: fieldImage_7,
+    image: imgGisLayers,
     desc: "GIS basin analysis and satellite image support for identifying priority irrigation areas.",
   },
   {
@@ -125,7 +133,7 @@ export const PROJECTS = [
     year: "2023",
     theme: "Water Supply",
     type: "Consulting",
-    image: fieldImage_9,
+    image: imgEra5Temperature,
     desc: "Climate risk assessment with CMIP5/CMIP6 projections and HEC-RAS modeling for a regional water supply.",
   },
   {
@@ -136,7 +144,7 @@ export const PROJECTS = [
     year: "2023",
     theme: "Climate Change",
     type: "Research",
-    image: fieldImage_0,
+    image: imgDataNetwork,
     desc: "Cloud-based evaluation of 54 CMIP5 global climate models for overseas water resources projects.",
   },
   {
@@ -147,7 +155,7 @@ export const PROJECTS = [
     year: "2023",
     theme: "Dams",
     type: "Consulting",
-    image: fieldImage_2,
+    image: imgDischarge,
     desc: "Hydrological and dam operation data collection and river flow analysis to support dam upgrading.",
   },
   {
@@ -158,7 +166,7 @@ export const PROJECTS = [
     year: "2023",
     theme: "Water Resources",
     type: "Consulting",
-    image: fieldImage_6,
+    image: imgSatellite,
     desc: "Seasonal paddy mapping and land use time-series analysis (2016–2022) with MODIS and machine learning.",
   },
   {
@@ -169,7 +177,7 @@ export const PROJECTS = [
     year: "2022",
     theme: "Coastal Monitoring",
     type: "Consulting",
-    image: fieldImage_1,
+    image: imgSatelliteAnalysis,
     desc: "AI-based satellite monitoring of shoreline change, coastal erosion, and coral reef conditions.",
   },
   {
@@ -180,7 +188,7 @@ export const PROJECTS = [
     year: "2022",
     theme: "Remote Sensing",
     type: "Research",
-    image: fieldImage_3,
+    image: imgCnn,
     desc: "Supervised machine learning for automated classification of river channel vegetation from satellite imagery.",
   },
   {
@@ -191,7 +199,7 @@ export const PROJECTS = [
     year: "2022",
     theme: "Sediment Management",
     type: "Consulting",
-    image: fieldImage_5,
+    image: imgGravelRiver,
     desc: "Cross-section analysis and iRIC hydraulic modeling to support basin-wide sediment management.",
   },
   {
@@ -202,7 +210,7 @@ export const PROJECTS = [
     year: "2021",
     theme: "Coastal Conservation",
     type: "Consulting",
-    image: fieldImage_4,
+    image: imgGisLayers,
     desc: "Satellite land cover classification and time-series change detection of coastal regions.",
   },
   {
@@ -213,7 +221,7 @@ export const PROJECTS = [
     year: "2018",
     theme: "Flood Damage",
     type: "Research",
-    image: fieldImage_7,
+    image: imgPursatFloodMap,
     desc: "RRI flood modeling and depth–duration–damage functions for early, medium, and late maturity rice.",
   },
   {
@@ -224,7 +232,7 @@ export const PROJECTS = [
     year: "2016",
     theme: "Water Supply",
     type: "Development Program",
-    image: fieldImage_9,
+    image: imgDischarge,
     desc: "Design and monitoring of commune-based water supply systems with private operators.",
   },
 ];
