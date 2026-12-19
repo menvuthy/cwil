@@ -1,6 +1,20 @@
+/* Light footer matching the white navbar: navy headings, gray text, teal accents */
 footer {
-  background: var(--color-dark);
+  --footer-bg: #f5f8fa;
+  --footer-heading: #0b2e4f;
+  --footer-text: #5f6f7d;
+  --footer-muted: #8a97a3;
+  --footer-border: #e1e7ed;
+  background: var(--footer-bg);
+  border-top: 3px solid var(--red);
   padding: 3.5rem 0 1.5rem;
+}
+
+.footer-logo-image {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .footer-logo {
@@ -24,13 +38,13 @@ footer {
 }
 
 .footer-logo span {
-  color: #fff;
+  color: var(--footer-heading);
   font-size: 19px;
   font-weight: 600;
 }
 
 .footer-brand p {
-  color: rgba(255, 255, 255, 0.45);
+  color: var(--footer-text);
   font-size: 16px;
   line-height: 1.7;
   max-width: 280px;
@@ -44,10 +58,23 @@ footer {
 }
 
 .footer-col h4 {
-  color: #fff;
+  position: relative;
+  color: var(--footer-heading);
   font-size: 17px;
   font-weight: 600;
   margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.footer-col h4::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  height: 2px;
+  background: var(--red);
+  border-radius: 2px;
 }
 
 .footer-col ul {
@@ -59,7 +86,7 @@ footer {
 }
 
 .footer-col ul li a {
-  color: rgba(255, 255, 255, 0.45);
+  color: var(--footer-text);
   font-size: 16px;
   text-decoration: none;
   transition: color 0.15s;
@@ -70,7 +97,7 @@ footer {
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--footer-border);
   padding-top: 1.25rem;
   display: flex;
   align-items: center;
@@ -78,7 +105,7 @@ footer {
 }
 
 .footer-bottom p {
-  color: rgba(255, 255, 255, 0.3);
+  color: var(--footer-muted);
   font-size: 15px;
 }
 .research-list {
@@ -113,6 +140,11 @@ footer {
 
   .footer-logo span {
     font-size: 16px;
+  }
+
+  .footer-logo-image {
+    width: 44px;
+    height: 44px;
   }
 
   .footer-brand p,

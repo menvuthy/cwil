@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "./style/Footer.css";
+import logo from "../assets/CWIL.svg";
 
 export default function Footer() {
   return (
@@ -9,7 +10,11 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <div className="footer-logo">
-              {/* <div className="footer-logo-icon">CWIL</div> */}
+              <img
+                src={logo}
+                alt="CWIL logo"
+                className="footer-logo-image"
+              />
               <span>Cambodia Water Intelligence Lab</span>
             </div>
             <p>
@@ -33,7 +38,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/Research/water-source">Water Source Assessemnt</Link>
+                <Link to="/Research/water-source">Water Source Assessment</Link>
               </li>
               <li>
                 <Link to="/Research/hydropower">
