@@ -10,7 +10,7 @@ import {
 } from "react-share";
 
 import researchImage from "../../assets/research/field/field_0.png";
-import Hero from "../../assets/research/field/field_0.png";
+import Hero from "../../assets/home-bg-2.jpg";
 import MigrationMap from "../../assets/research/field/field_0.png";
 import ErosionDepositionChart from "../../assets/research/field/field_0.png";
 
