@@ -1,4 +1,5 @@
 import { Head } from "vike-react/Head";
+import { formatTitle } from "../../utils/pageTitle";
 
 const SITE_URL = "https://cwil.vercel.app";
 
@@ -8,12 +9,12 @@ export default function Seo({
   image = `${SITE_URL}/og-image.png`,
   path = "/",
 }) {
-  const pageTitle = `${title} | CWIL`;
+  // The <title> tag itself comes from utils/pageTitle.js (catch-all/+title.js).
+  const pageTitle = formatTitle(title);
   const url = `${SITE_URL}${path}`;
 
   return (
     <Head>
-      <title>{pageTitle}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
 

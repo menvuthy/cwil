@@ -4,6 +4,7 @@ import { HelmetProvider } from "react-helmet-async";
 
 import App from "../../App.jsx";
 import ScrollToTop from "../components/ScrollToTop";
+import PageTitle from "../components/PageTitle";
 import "../../index.css";
 
 export default function Page() {
@@ -17,6 +18,7 @@ export default function Page() {
     <HelmetProvider>
       <Router {...routerProps}>
         <ScrollToTop />
+        <PageTitle />
         <App />
       </Router>
     </HelmetProvider>
