@@ -5,65 +5,15 @@ import "./style/Research.css";
 import Hero from "../assets/research/hero-banner.png";
 import researchImage from "../assets/research/RnD.jpg";
 
-import fieldImage_1 from "../assets/research/field/field_0.png";
-import fieldImage_2 from "../assets/research/field/field_2.png";
-import fieldImage_3 from "../assets/research/field/field_3.png";
-import fieldImage_4 from "../assets/research/field/field_4.png";
-import fieldImage_5 from "../assets/research/field/field_5.png";
-import fieldImage_6 from "../assets/research/field/field_6.png";
-import fieldImage_7 from "../assets/research/field/field_7.png";
-import fieldImage_8 from "../assets/research/field/field_9.png";
+import { RESEARCH_FIELDS } from "./data/researchFields";
 
-const RESEARCH = [
-  {
-    slug: "flood-modeling",
-    title: "Flood Modeling & Risk Analysis",
-    image: fieldImage_1,
-    desc: "Hydrodynamic flood models, hazard maps, and early warning systems for river, urban, and coastal zones.",
-  },
-  {
-    slug: "water-infrastructure",
-    image: fieldImage_2,
-    title: "Water Infrastructure & Drainage",
-    desc: "Design and assessment of drainage networks, irrigation canals, and flood protection structures.",
-  },
-  {
-    slug: "water-source",
-    image: fieldImage_3,
-    title: "Water Source Assessment",
-    desc: "Comprehensive evaluation of surface water and groundwater availability, quality, and sustainability.",
-  },
-  {
-    slug: "hydropower",
-    image: fieldImage_4,
-    title: "Hydropower & River Analysis",
-    desc: "Flow duration curves, energy yield estimation, and environmental flow studies for hydropower development.",
-  },
-  {
-    slug: "climate-change",
-    image: fieldImage_5,
-    title: "Climate Change Impact Assessment",
-    desc: "CMIP6 downscaling and hydrological projections to assess future water availability and flood risk.",
-  },
-  {
-    slug: "remote-sensing",
-    image: fieldImage_6,
-    title: "Remote Sensing & Satellite Observation",
-    desc: "Land cover classification, flood mapping, and vegetation health monitoring using satellite and UAV data.",
-  },
-  {
-    slug: "data-science",
-    image: fieldImage_7,
-    title: "AI & Data Science for Water",
-    desc: "Machine learning streamflow prediction, anomaly detection, and data-driven early warning systems.",
-  },
-  {
-    slug: "geospatial",
-    image: fieldImage_8,
-    title: "Geospatial Analysis & Software Development",
-    desc: "Custom GIS pipelines, interactive web mapping portals, and spatial database solutions.",
-  },
-];
+// Cards use the shared research field content (title, desc, card image)
+const RESEARCH = RESEARCH_FIELDS.map((f) => ({
+  slug: f.slug,
+  title: f.title,
+  image: f.cardImage,
+  desc: f.desc,
+}));
 
 export default function Research() {
   useEffect(() => {
