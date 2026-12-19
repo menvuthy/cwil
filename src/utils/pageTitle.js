@@ -7,7 +7,7 @@ import { RESEARCH_FIELDS } from "../pages/data/researchFields";
 const SITE = "CWIL";
 
 const STATIC_TITLES = {
-  "/": "Home",
+  "/": "Cambodia Water Intelligence Lab",
   "/about": "About",
   "/research": "Research",
   "/projects": "Projects",
