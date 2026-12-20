@@ -1,4 +1,5 @@
 import React, { useEffect } from "react";
+import { FaGraduationCap } from "react-icons/fa";
 import "./style/About.css";
 
 import aboutHero from "../assets/about-us/hero-bg.jpg";
@@ -17,7 +18,13 @@ const TEAM_MEMBERS = [
     name: "Men Vuthy",
     role: "Research Team Leader",
     education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
-    bio: "Specialized in hydrology, flood analysis, water resources engineering, hydropower planning, GIS, remote sensing, and machine learning applications for water systems.",
+    specialties: [
+      "Hydrology & flood analysis",
+      "Water resources engineering",
+      "Hydropower planning",
+      "GIS & remote sensing",
+      "Machine learning for water systems",
+    ],
   },
 
   {
@@ -25,7 +32,13 @@ const TEAM_MEMBERS = [
     name: "Thorn Watvatey",
     role: "Research Member",
     education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
-    bio: "Specialized in hydrology, flood analysis, water resources engineering, hydropower planning, GIS, remote sensing, and machine learning applications for water systems.",
+    specialties: [
+      "Hydrology & flood analysis",
+      "Water resources engineering",
+      "Hydropower planning",
+      "GIS & remote sensing",
+      "Machine learning for water systems",
+    ],
   },
 
   {
@@ -33,7 +46,13 @@ const TEAM_MEMBERS = [
     name: "Chheng Por Y",
     role: "Research Member",
     education: "M.Eng. in Civil Engineering, The University of Tokyo, Cambodia",
-    bio: "Specialized in hydrology, flood analysis, water resources engineering, hydropower planning, GIS, remote sensing, and machine learning applications for water systems.",
+    specialties: [
+      "Hydrology & flood analysis",
+      "Water resources engineering",
+      "Hydropower planning",
+      "GIS & remote sensing",
+      "Machine learning for water systems",
+    ],
   },
 
   {
@@ -41,7 +60,13 @@ const TEAM_MEMBERS = [
     name: "Chheng Hongchhay",
     role: "Research Member",
     education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
-    bio: "Specialized in hydrology, flood analysis, water resources engineering, hydropower planning, GIS, remote sensing, and machine learning applications for water systems.",
+    specialties: [
+      "Hydrology & flood analysis",
+      "Water resources engineering",
+      "Hydropower planning",
+      "GIS & remote sensing",
+      "Machine learning for water systems",
+    ],
   },
 ];
 
@@ -179,14 +204,20 @@ export default function About() {
 
                 <div className="team-content">
                   <h4>{member.name}</h4>
-
                   <span className="team-role">{member.role}</span>
 
                   {member.education && (
-                    <p className="team-education">{member.education}</p>
+                    <p className="team-education">
+                      <FaGraduationCap aria-hidden="true" />
+                      <span>{member.education}</span>
+                    </p>
                   )}
 
-                  <p className="team-bio">{member.bio}</p>
+                  <ul className="team-specialties">
+                    {member.specialties.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
                 </div>
               </div>
             ))}
