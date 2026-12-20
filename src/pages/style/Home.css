@@ -45,13 +45,13 @@
 /* HERO */
 .hero {
   background: var(--dark2);
-  min-height: 100vh;
+  min-height: calc(100vh - 102px);
   width: 100%;
   display: flex;
   align-items: center;
   position: relative;
   overflow: hidden;
-  padding: 102px 0 4rem;
+  padding: 4rem 0;
 }
 
 .hero-bg {

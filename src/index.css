@@ -257,3 +257,8 @@ p {
     font-size: 14px;
   }
 }
+
+/* Start page content below the fixed navbar (Navbar.css: height 102px) */
+.main-content {
+  padding-top: 102px;
+}
