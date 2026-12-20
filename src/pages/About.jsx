@@ -1,10 +1,10 @@
 import React, { useEffect } from "react";
-import { FaGraduationCap } from "react-icons/fa";
+import { FaGraduationCap, FaBriefcase } from "react-icons/fa";
 import "./style/About.css";
 
 import aboutHero from "../assets/about-us/hero-bg.jpg";
 
-import menPhoto from "../assets/about-us/vuthy.jpg";
+import menPhoto from "../assets/about-us/vuthy.png";
 import member2Photo from "../assets/about-us/vatey.jpg";
 import member3Photo from "../assets/about-us/por-y.jpg";
 import member4Photo from "../assets/about-us/hongchhay.jpg";
@@ -16,8 +16,9 @@ const TEAM_MEMBERS = [
   {
     image: menPhoto,
     name: "Men Vuthy",
-    role: "Research Team Leader",
-    education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
+    role: "Team Leader",
+    education: "PhD (D1) in Civil Eng, The University of Tokyo, Japan",
+    work: "Nippon Koei Co Ltd., Tokyo, Japan",
     specialties: [
       "Hydrology & flood analysis",
       "Water resources engineering",
@@ -31,7 +32,7 @@ const TEAM_MEMBERS = [
     image: member2Photo,
     name: "Thorn Watvatey",
     role: "Research Member",
-    education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
+    education: "Master in Civil Engineering, Institute of Science Tokyo, Japan",
     specialties: [
       "Hydrology & flood analysis",
       "Water resources engineering",
@@ -206,11 +207,22 @@ export default function About() {
                   <h4>{member.name}</h4>
                   <span className="team-role">{member.role}</span>
 
-                  {member.education && (
-                    <p className="team-education">
-                      <FaGraduationCap aria-hidden="true" />
-                      <span>{member.education}</span>
-                    </p>
+                  {(member.education || member.work) && (
+                    <div className="team-background">
+                      {member.education && (
+                        <p className="team-education">
+                          <FaGraduationCap aria-hidden="true" />
+                          <span>{member.education}</span>
+                        </p>
+                      )}
+
+                      {member.work && (
+                        <p className="team-education">
+                          <FaBriefcase aria-hidden="true" />
+                          <span>{member.work}</span>
+                        </p>
+                      )}
+                    </div>
                   )}
 
                   <ul className="team-specialties">

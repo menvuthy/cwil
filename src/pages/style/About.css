@@ -310,13 +310,21 @@
   font-weight: 600;
 }
 
+/* Education (line 1) and work (line 2) */
+.team-background {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e6ebf0;
+}
+
 .team-education {
   display: flex;
   align-items: flex-start;
   gap: 0.5rem;
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid #e6ebf0;
+  margin: 0;
 
   color: #556;
   font-size: 0.9rem;
