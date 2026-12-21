@@ -5,6 +5,7 @@ import "./style/About.css";
 import aboutHero from "../assets/about-us/hero-bg.jpg";
 
 import menPhoto from "../assets/about-us/vuthy.png";
+import member1Photo from "../assets/about-us/phanna.jpg";
 import member2Photo from "../assets/about-us/vatey.jpg";
 import member3Photo from "../assets/about-us/por-y.jpg";
 import member4Photo from "../assets/about-us/hongchhay.jpg";
@@ -16,9 +17,26 @@ const TEAM_MEMBERS = [
   {
     image: menPhoto,
     name: "Men Vuthy",
-    role: "Team Leader",
-    education: "PhD (D1) in Civil Eng, The University of Tokyo, Japan",
+    native: "ម៉ែន វុឌ្ឍី",
+    role: "Researcher (TL)",
+    education: "PhD (D1), Civil Eng, The University of Tokyo, Japan",
     work: "Nippon Koei Co Ltd., Tokyo, Japan",
+    specialties: [
+      "Hydrology & flood analysis",
+      "Water resources engineering",
+      "Hydropower planning",
+      "GIS & remote sensing",
+      "Machine learning for water systems",
+    ],
+  },
+
+  {
+    image: member1Photo,
+    name: "Ly Sophanna",
+    native: "លី សុផាន់ណា",
+    role: "Researcher",
+    education: "PhD, Civil Eng, Institute of Science Tokyo, Japan",
+    work: "Ministry of Environment (MOE), Cambodia",
     specialties: [
       "Hydrology & flood analysis",
       "Water resources engineering",
@@ -31,8 +49,10 @@ const TEAM_MEMBERS = [
   {
     image: member2Photo,
     name: "Thorn Watvatey",
-    role: "Research Member",
-    education: "Master in Civil Engineering, Institute of Science Tokyo, Japan",
+    native: "ថន វត្តវត្តី",
+    role: "Researcher",
+    education: "Bachelor, Water and Environmental Eng, ITC",
+    work: "Phnom Penh Water Supply Authority (PPWSA), Cambodia",
     specialties: [
       "Hydrology & flood analysis",
       "Water resources engineering",
@@ -45,8 +65,10 @@ const TEAM_MEMBERS = [
   {
     image: member3Photo,
     name: "Chheng Por Y",
-    role: "Research Member",
-    education: "M.Eng. in Civil Engineering, The University of Tokyo, Cambodia",
+    native: "ឆេង ប៉ោអ៊ី",
+    role: "Researcher",
+    education: "Master, Water Resources Eng, Hohai University, China",
+    // work: "Nippon Koei Co Ltd., Tokyo, Japan",
     specialties: [
       "Hydrology & flood analysis",
       "Water resources engineering",
@@ -59,14 +81,27 @@ const TEAM_MEMBERS = [
   {
     image: member4Photo,
     name: "Chheng Hongchhay",
-    role: "Research Member",
-    education: "M.Eng. in Civil Engineering, The University of Tokyo, Japan",
+    native: "ឆេង ហុងឆាយ",
+    role: "Researcher",
+    education: "Bachelor, Geo-resources and Geotechnical Eng., ITC ",
+    work: "Ministry of Post and Telecommunications (MPTC), Cambodia",
     specialties: [
-      "Hydrology & flood analysis",
-      "Water resources engineering",
-      "Hydropower planning",
-      "GIS & remote sensing",
-      "Machine learning for water systems",
+      "Remote Sensing Analyst and Application ",
+      "GIS and Sattellite Image Analysis ",
+    ],
+  },
+
+  {
+    image: member4Photo,
+    name: "Kao Chanbora",
+    native: "កៅ ច័ន្ទបូរ៉ា",
+    role: "Researcher",
+    education:
+      "Master , Water and Environmental Eng, ITC & Paul Sabatier University, France",
+    work: "Phnom Penh Water Supply Authority (PPWSA), Cambodia",
+    specialties: [
+      "Hydrology & Water Resources",
+      "Urban Flood Modeling and Assessment",
     ],
   },
 ];
@@ -204,7 +239,15 @@ export default function About() {
                 />
 
                 <div className="team-content">
-                  <h4>{member.name}</h4>
+                  <h4>
+                    {member.name}
+                    {member.native && (
+                      <span className="team-native" lang="km">
+                        {" "}
+                        ({member.native})
+                      </span>
+                    )}
+                  </h4>
                   <span className="team-role">{member.role}</span>
 
                   {(member.education || member.work) && (
