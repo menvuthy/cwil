@@ -116,6 +116,12 @@
   color: #0b2e4f;
 }
 
+.pmap-home a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .pmap .leaflet-bar a:hover {
   color: #ffffff;
   background: #0097b2;

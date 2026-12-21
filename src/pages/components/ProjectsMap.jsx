@@ -55,11 +55,14 @@ function markerIcon(L, count, active) {
  * counts:          { [country]: number of projects } for the current year/search filters
  * activeCountry:   selected country, or "All"
  * onSelectCountry: called with a country name when its marker is clicked
+ * viewKey:         bump to re-centre on activeCountry even if it hasn't changed
+ *                  (e.g. "Show All" after the visitor has panned away)
  */
 export default function ProjectsMap({
   counts,
   activeCountry,
   onSelectCountry,
+  viewKey = 0,
 }) {
   const containerRef = useRef(null);
   const mapRef = useRef(null);
@@ -96,6 +99,28 @@ export default function ProjectsMap({
       map.on("click", () => map.scrollWheelZoom.enable());
       map.on("mouseout", () => map.scrollWheelZoom.disable());
 
+      // "Home" button under the zoom buttons: back to the starting view.
+      const HomeControl = L.Control.extend({
+        options: { position: "topleft" },
+        onAdd() {
+          const bar = L.DomUtil.create("div", "leaflet-bar pmap-home");
+          const button = L.DomUtil.create("a", "", bar);
+          button.href = "#";
+          button.setAttribute("role", "button");
+          button.title = "Back to all project locations";
+          button.setAttribute("aria-label", button.title);
+          button.innerHTML =
+            '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3z"/></svg>';
+          L.DomEvent.disableClickPropagation(bar);
+          L.DomEvent.on(button, "click", (event) => {
+            L.DomEvent.preventDefault(event);
+            map.flyToBounds(allBounds(L), { padding: [40, 40], duration: 1.1 });
+          });
+          return bar;
+        },
+      });
+      new HomeControl().addTo(map);
+
       mapRef.current = map;
       const coords = COUNTRY_COORDS[propsRef.current.activeCountry];
       if (coords) map.setView(coords, COUNTRY_ZOOM);
@@ -120,7 +145,7 @@ export default function ProjectsMap({
   useEffect(() => {
     focusCountry();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [activeCountry]);
+  }, [activeCountry, viewKey]);
 
   function allBounds(L) {
     return L.latLngBounds(Object.values(COUNTRY_COORDS));

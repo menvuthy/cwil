@@ -10,6 +10,14 @@ export default function Projects() {
   const [activeCountry, setActiveCountry] = useState("All");
   const [activeYear, setActiveYear] = useState("All");
   const [searchTerm, setSearchTerm] = useState("");
+  // Bumped on every country pick so the map re-centres even if the
+  // selection is unchanged (e.g. "Show All" after panning the map).
+  const [mapViewKey, setMapViewKey] = useState(0);
+
+  const selectCountry = (country) => {
+    setActiveCountry(country);
+    setMapViewKey((key) => key + 1);
+  };
 
   const countries = [
     "All",
@@ -123,7 +131,7 @@ export default function Projects() {
                   type="button"
                   className={activeCountry === "All" ? "active" : ""}
                   onClick={() => {
-                    setActiveCountry("All");
+                    selectCountry("All");
                     setActiveYear("All");
                   }}
                 >
@@ -134,7 +142,8 @@ export default function Projects() {
               <ProjectsMap
                 counts={countryCounts}
                 activeCountry={activeCountry}
-                onSelectCountry={setActiveCountry}
+                onSelectCountry={selectCountry}
+                viewKey={mapViewKey}
               />
             </div>
 
@@ -171,7 +180,7 @@ export default function Projects() {
                       type="button"
                       key={country}
                       className={activeCountry === country ? "active" : ""}
-                      onClick={() => setActiveCountry(country)}
+                      onClick={() => selectCountry(country)}
                     >
                       {country}
                     </button>
