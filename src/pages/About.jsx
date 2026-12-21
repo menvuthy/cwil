@@ -19,14 +19,14 @@ const TEAM_MEMBERS = [
     name: "Men Vuthy",
     native: "ម៉ែន វុឌ្ឍី",
     role: "Researcher (TL)",
-    education: "PhD (D1), Civil Eng, The University of Tokyo, Japan",
+    education: "PhD (D1), Hydro & Energy Eng, The University of Tokyo, Japan",
     work: "Nippon Koei Co Ltd., Tokyo, Japan",
     specialties: [
-      "Hydrology & flood analysis",
-      "Water resources engineering",
-      "Hydropower planning",
-      "GIS & remote sensing",
-      "Machine learning for water systems",
+      "Hydraulic & Hydrologic Analysis",
+      "Hydropower Potential Assessment & Inventory",
+      "GIS & Satellite Image Analysis",
+      "Climate Change Analysis",
+      "Machine Learning for Water System",
     ],
   },
 
@@ -87,7 +87,7 @@ const TEAM_MEMBERS = [
     work: "Ministry of Post and Telecommunications (MPTC), Cambodia",
     specialties: [
       "Remote Sensing Analyst and Application ",
-      "GIS and Sattellite Image Analysis ",
+      "GIS and Satellite Image Analysis ",
     ],
   },
 
