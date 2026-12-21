@@ -1,25 +1,10 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { PROJECTS } from "./data/projects";
 import "./style/Projects.css";
 
 import Hero from "../assets/project/hero-bg.jpg";
-import WorldMap from "../assets/project/asia_map.png";
-
-// Countries shown on the map. Positions are set in Projects.css (.map-marker.<className>).
-// labelLeft puts the label on the left of the dot to avoid overlapping neighbours.
-const MAP_MARKERS = [
-  { country: "Nepal", className: "nepal" },
-  { country: "Bangladesh", className: "bangladesh", labelLeft: true },
-  { country: "Maldives", className: "maldives", labelLeft: true },
-  { country: "Cambodia", className: "cambodia", labelLeft: true },
-  { country: "Vietnam", className: "vietnam" },
-  { country: "Philippines", className: "philippines" },
-  { country: "Malaysia", className: "malaysia" },
-  { country: "Indonesia", className: "indonesia" },
-  { country: "Japan", className: "japan" },
-  { country: "Madagascar", className: "madagascar" },
-];
+import ProjectsMap from "./components/ProjectsMap";
 
 export default function Projects() {
   const [activeCountry, setActiveCountry] = useState("All");
@@ -33,21 +18,38 @@ export default function Projects() {
 
   const years = ["All", ...new Set(PROJECTS.map((project) => project.year))];
 
-  const filteredProjects = PROJECTS.filter((project) => {
-    const countryMatch =
-      activeCountry === "All" || project.country === activeCountry;
+  const term = searchTerm.toLowerCase();
 
-    const yearMatch = activeYear === "All" || project.year === activeYear;
+  // Year + search filters; the map counts projects per country from these.
+  const yearSearchProjects = useMemo(
+    () =>
+      PROJECTS.filter((project) => {
+        const yearMatch = activeYear === "All" || project.year === activeYear;
 
-    const searchMatch =
-      searchTerm === "" ||
-      project.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      project.country.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      project.theme.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      project.type.toLowerCase().includes(searchTerm.toLowerCase());
+        const searchMatch =
+          term === "" ||
+          project.title.toLowerCase().includes(term) ||
+          project.country.toLowerCase().includes(term) ||
+          project.theme.toLowerCase().includes(term) ||
+          project.type.toLowerCase().includes(term);
 
-    return countryMatch && yearMatch && searchMatch;
-  });
+        return yearMatch && searchMatch;
+      }),
+    [activeYear, term],
+  );
+
+  const filteredProjects = yearSearchProjects.filter(
+    (project) => activeCountry === "All" || project.country === activeCountry,
+  );
+
+  const countryCounts = useMemo(
+    () =>
+      yearSearchProjects.reduce((counts, project) => {
+        counts[project.country] = (counts[project.country] || 0) + 1;
+        return counts;
+      }, {}),
+    [yearSearchProjects],
+  );
 
   const groupedProjects = filteredProjects.reduce((groups, project) => {
     if (!groups[project.year]) {
@@ -129,29 +131,11 @@ export default function Projects() {
                 </button>
               </div>
 
-              <div className="world-map">
-                <img
-                  src={WorldMap}
-                  alt="World Map"
-                  className="world-map-image"
-                />
-
-                {/* markers */}
-                {MAP_MARKERS.map(({ country, className, labelLeft }) => (
-                  <button
-                    key={country}
-                    type="button"
-                    className={`map-marker ${className}${
-                      labelLeft ? " label-left" : ""
-                    }${activeCountry === country ? " active" : ""}`}
-                    onClick={() => setActiveCountry(country)}
-                    aria-label={`${country} projects`}
-                  >
-                    <span className="marker-dot"></span>
-                    <span className="marker-label">{country}</span>
-                  </button>
-                ))}
-              </div>
+              <ProjectsMap
+                counts={countryCounts}
+                activeCountry={activeCountry}
+                onSelectCountry={setActiveCountry}
+              />
             </div>
 
             {/* RIGHT: FILTER SUMMARY */}

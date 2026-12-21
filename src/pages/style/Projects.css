@@ -442,6 +442,9 @@
 
 /* Map Panel */
 .projects-map-panel {
+  /* Header on top, map fills the rest of the panel's height */
+  display: flex;
+  flex-direction: column;
   background: #ffffff;
   border: var(--border-light);
   border-radius: 30px;
@@ -477,170 +480,6 @@
 .map-header button.active {
   color: #ffffff;
   background: var(--color-primary);
-}
-
-/* Stylized World Map */
-.world-map {
-  position: relative;
-  min-height: 400px;
-  overflow: hidden;
-  background: linear-gradient(135deg, #eaf5fb 0%, #f8fcff 100%);
-}
-
-.world-map::before {
-  content: "";
-  position: absolute;
-  inset: 2rem;
-  border: 1px solid rgba(11, 79, 140, 0.08);
-  border-radius: 24px;
-  background-image:
-    linear-gradient(rgba(11, 79, 140, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(11, 79, 140, 0.06) 1px, transparent 1px);
-  background-size: 42px 42px;
-  pointer-events: none;
-}
-
-.world-map::after {
-  content: "CWIL Project Map";
-  position: absolute;
-  left: 3rem;
-  bottom: 2rem;
-  color: rgba(11, 46, 79, 0.22);
-  font-size: 20px;
-  font-weight: 600;
-  letter-spacing: -1px;
-  pointer-events: none;
-}
-
-.world-map-image {
-  width: 100%;
-  height: 100%;
-  min-height: 400px;
-}
-
-/* Markers */
-.map-marker {
-  position: absolute;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  border: none;
-  background: transparent;
-  cursor: pointer;
-}
-
-.marker-dot {
-  position: relative;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: var(--color-primary);
-  box-shadow: 0 0 0 8px rgba(204, 0, 0, 0.12);
-  transition: all 0.3s ease;
-}
-
-.marker-dot::after {
-  content: "";
-  position: absolute;
-  inset: -8px;
-  border-radius: 50%;
-  border: 1px solid rgba(204, 0, 0, 0.35);
-  animation: markerPulse 2s infinite;
-}
-
-.marker-label {
-  padding: 0.45rem 0.75rem;
-  color: var(--color-page);
-  font-size: 14px;
-  font-weight: 700;
-  background: #ffffff;
-  border: 1px solid rgba(11, 79, 140, 0.08);
-  border-radius: 999px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-  transition: all 0.3s ease;
-}
-
-.map-marker:hover .marker-dot,
-.map-marker.active .marker-dot {
-  transform: scale(1.2);
-  background: #0b2e4f;
-  box-shadow: 0 0 0 10px rgba(11, 46, 79, 0.14);
-}
-
-.map-marker:hover .marker-label,
-.map-marker.active .marker-label {
-  color: #ffffff;
-  background: var(--color-primary);
-}
-
-/* Approximate marker locations on stylized map */
-.map-marker.nepal {
-  top: 26%;
-  left: 53%;
-}
-
-.map-marker.cambodia {
-  top: 44%;
-  left: 63%;
-}
-
-.map-marker.malaysia {
-  top: 52%;
-  left: 67%;
-}
-
-.map-marker.japan {
-  top: 21%;
-  left: 79%;
-}
-
-.map-marker.vietnam {
-  top: 36%;
-  left: 66%;
-}
-
-.map-marker.philippines {
-  top: 44%;
-  left: 71%;
-}
-
-.map-marker.indonesia {
-  top: 61%;
-  left: 68%;
-}
-
-.map-marker.bangladesh {
-  top: 37%;
-  left: 58.5%;
-}
-
-.map-marker.maldives {
-  top: 55%;
-  left: 52%;
-}
-
-.map-marker.madagascar {
-  top: 74%;
-  left: 36%;
-}
-
-/* Label on the left of the dot; the dot stays at the same left% anchor */
-.map-marker.label-left {
-  flex-direction: row-reverse;
-  transform: translateX(calc(-100% + 18px));
-}
-
-@keyframes markerPulse {
-  0% {
-    transform: scale(0.7);
-    opacity: 0.8;
-  }
-
-  100% {
-    transform: scale(1.7);
-    opacity: 0;
-  }
 }
 
 /* Filter Panel */
@@ -940,16 +779,6 @@
     margin-bottom: 4rem;
   }
 
-  .world-map {
-    min-height: 360px;
-  }
-
-  .world-map::after {
-    left: 1.2rem;
-    bottom: 1rem;
-    font-size: 26px;
-  }
-
   .map-header {
     padding: 1.1rem;
   }
@@ -957,37 +786,6 @@
   .map-header span {
     font-size: 15px;
   }
-
-  .marker-label {
-    font-size: 12px;
-    padding: 0.35rem 0.55rem;
-  }
-
-  .marker-dot {
-    width: 14px;
-    height: 14px;
-  }
-
-  /* Approximate marker locations on stylized map */
-  /* .map-marker.nepal {
-    top: 26%;
-    left: 53%;
-  }
-
-  .map-marker.cambodia {
-    top: 44%;
-    left: 63%;
-  }
-
-  .map-marker.malaysia {
-    top: 52%;
-    left: 67%;
-  }
-
-  .map-marker.japan {
-    top: 21%;
-    left: 79%;
-  } */
 
   .projects-filter-panel {
     padding: 1.5rem;
@@ -1020,35 +818,6 @@
   .projects-hero-tag,
   .section-kicker {
     font-size: 12px;
-  }
-
-  .world-map {
-    min-height: 320px;
-  }
-
-  /* Approximate marker locations on stylized map */
-  /* .map-marker.nepal {
-    top: 16%;
-    left: 53%;
-  }
-
-  .map-marker.cambodia {
-    top: 27%;
-    left: 62%;
-  }
-
-  .map-marker.malaysia {
-    top: 34%;
-    left: 66%;
-  }
-
-  .map-marker.japan {
-    top: 12%;
-    left: 78%;
-  } */
-
-  .marker-label {
-    font-size: 11px;
   }
 
   .project-count-box strong {
