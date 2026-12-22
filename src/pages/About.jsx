@@ -9,6 +9,7 @@ import member1Photo from "../assets/about-us/phanna.jpg";
 import member2Photo from "../assets/about-us/vatey.jpg";
 import member3Photo from "../assets/about-us/por-y.jpg";
 import member4Photo from "../assets/about-us/hongchhay.jpg";
+import member5Photo from "../assets/about-us/bora.jpg";
 
 import videoFile from "../assets/about-us/dsi-intro-video.mp4";
 import videoThumbnail from "../assets/about-us/video-thumb.png";
@@ -92,7 +93,7 @@ const TEAM_MEMBERS = [
   },
 
   {
-    image: member4Photo,
+    image: member5Photo,
     name: "Kao Chanbora",
     native: "កៅ ច័ន្ទបូរ៉ា",
     role: "Researcher",
