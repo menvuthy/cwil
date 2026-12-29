@@ -11,9 +11,6 @@ import member3Photo from "../assets/about-us/por-y.jpg";
 import member4Photo from "../assets/about-us/hongchhay.jpg";
 import member5Photo from "../assets/about-us/bora.jpg";
 
-import videoFile from "../assets/about-us/dsi-intro-video.mp4";
-import videoThumbnail from "../assets/about-us/video-thumb.png";
-
 const TEAM_MEMBERS = [
   {
     image: menPhoto,
@@ -165,39 +162,21 @@ export default function About() {
           </div>
 
           <div className="who-grid reveal">
-            {/* LEFT CONTENT */}
             <div className="who-content">
               {/* <h3>About CWIL</h3> */}
 
               <p>
                 Cambodia Water Intelligence Lab (CWIL) is an independent applied
                 research and engineering laboratory dedicated to advancing
-                science-based and data-driven water solutions.
+                science-based and data-driven water solutions. Our work
+                integrates hydrology, environmental engineering, remote sensing,
+                geospatial technologies, and artificial intelligence to address
+                complex challenges in water resources, flood management,
+                hydropower development, and climate resilience. By combining
+                scientific research with practical engineering applications,
+                CWIL contributes to informed decision-making and sustainable
+                development in Cambodia and beyond.
               </p>
-
-              <p>
-                Our work integrates hydrology, environmental engineering, remote
-                sensing, geospatial technologies, and artificial intelligence to
-                address complex challenges in water resources, flood management,
-                hydropower development, and climate resilience.
-              </p>
-
-              <p>
-                By combining scientific research with practical engineering
-                applications, CWIL contributes to informed decision-making and
-                sustainable development in Cambodia and beyond.
-              </p>
-            </div>
-
-            {/* RIGHT VIDEO */}
-
-            <div className="who-video">
-              <video
-                controls
-                preload="metadata"
-                poster={videoThumbnail}
-                src={videoFile}
-              />
             </div>
           </div>
         </div>

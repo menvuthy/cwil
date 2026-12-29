@@ -177,9 +177,10 @@
    WHO WE ARE
 ========================================================= */
 
+/* One column across the full container width (no video) */
 .who-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   align-items: center;
   gap: 3rem;
   margin-top: 3rem;
@@ -202,7 +203,7 @@
 
 .who-content p {
   margin: 0 0 1rem;
-  text-align: justify;
+  text-align: center;
   color: var(--color-text);
   font-size: var(--p-size);
   line-height: 1.9;
