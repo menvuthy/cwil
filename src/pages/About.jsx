@@ -167,16 +167,16 @@ export default function About() {
 
               <p>
                 Cambodia Water Intelligence Lab (CWIL) is an independent
-                research laboratory founded by a group of young Cambodian water
-                engineers. We study how Cambodia’s water systems work and share
-                findings and tools that help improve existing solutions and
-                develop new ones. We combine various knowldge including
-                hydrology, remote sensing, geospatial analysis, climate change,
-                environment and artificial intelligence to understand how water
-                moves through rivers and cities, assess flood risk, and evaluate
-                hydropower potential. Our goal is to help engineers, planners,
-                and decision-makers use research to manage water resources
-                sustainably in Cambodia and beyond.
+                research laboratory founded by young Cambodian water engineers.
+                We study how water systems work and how they respond to changes
+                in land use, climate, and the environment. We share our findings
+                and tools to help improve existing approaches and develop new
+                solutions to water challenges. We combine water science and
+                engineering with satellite observations, geospatial analysis,
+                and artificial intelligence (AI). Our goal is to help engineers,
+                planners, and decision-makers use research to manage water
+                resources sustainably and plan for future needs in Cambodia and
+                beyond.
               </p>
             </div>
           </div>
@@ -279,8 +279,8 @@ export default function About() {
               <span className="mv-label">Vision</span>
               <h4>Becoming a Regional Water Intelligence Lab</h4>
               <p>
-                To become a leading research and innovation laboratory in
-                Southeast Asia, recognized for scientific excellence, practical
+                To become a regional research and innovation laboratory in
+                Cambodia, recognized for scientific excellence, practical
                 impact, and data-driven solutions in water and environmental
                 management.
               </p>
