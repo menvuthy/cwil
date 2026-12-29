@@ -166,16 +166,17 @@ export default function About() {
               {/* <h3>About CWIL</h3> */}
 
               <p>
-                Cambodia Water Intelligence Lab (CWIL) is an independent applied
-                research and engineering laboratory dedicated to advancing
-                science-based and data-driven water solutions. Our work
-                integrates hydrology, environmental engineering, remote sensing,
-                geospatial technologies, and artificial intelligence to address
-                complex challenges in water resources, flood management,
-                hydropower development, and climate resilience. By combining
-                scientific research with practical engineering applications,
-                CWIL contributes to informed decision-making and sustainable
-                development in Cambodia and beyond.
+                Cambodia Water Intelligence Lab (CWIL) is an independent
+                research laboratory founded by a group of young Cambodian water
+                engineers. We study how Cambodia’s water systems work and share
+                findings and tools that help improve existing solutions and
+                develop new ones. We combine various knowldge including
+                hydrology, remote sensing, geospatial analysis, climate change,
+                environment and artificial intelligence to understand how water
+                moves through rivers and cities, assess flood risk, and evaluate
+                hydropower potential. Our goal is to help engineers, planners,
+                and decision-makers use research to manage water resources
+                sustainably in Cambodia and beyond.
               </p>
             </div>
           </div>
