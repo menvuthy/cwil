@@ -367,8 +367,8 @@ function Home() {
             <div className="contact-item">
               <span>✉</span>
 
-              <a href="mailto:cwil-kh@gmail.com" className="contact-email">
-                cwil-kh@gmail.com
+              <a href="mailto:cwil.kh@gmail.com" className="contact-email">
+                cwil.kh@gmail.com
               </a>
             </div>
 

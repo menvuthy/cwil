@@ -14,9 +14,9 @@ export default function Footer() {
               <span>Cambodia Water Intelligence Lab</span>
             </div>
             <p>
-              A multidisciplinary engineering consultancy delivering precision
-              geospatial, hydrological, and environmental solutions to clients
-              across the globe.
+              We are a team of researchers driven by one goal: solving
+              Cambodia's water challenges through science, data and cutting-edge
+              technology.
             </p>
           </div>
 
