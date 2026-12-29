@@ -23,7 +23,7 @@ const TEAM_MEMBERS = [
     education: "PhD Student (D1), Civil Eng, The University of Tokyo, Japan",
     work: "Nippon Koei Co Ltd., Tokyo, Japan",
     specialties: [
-      "Flood Modeling, Risk & Damage Assessment",
+      "Flood Analysis, Risk & Damage Assessment",
       "Hydropower Potential Assessment & Inventory",
       "GIS & Satellite Image Analysis",
       "Climate Change Impact Assessment",
@@ -39,11 +39,8 @@ const TEAM_MEMBERS = [
     education: "PhD, Civil Eng, Institute of Science Tokyo, Japan",
     work: "Ministry of Environment (MOE), Cambodia",
     specialties: [
-      "Hydrology & flood analysis",
-      "Water resources engineering",
-      "Hydropower planning",
-      "GIS & remote sensing",
-      "Machine learning for water systems",
+      "Environmental Impact Assessement",
+      "Hydrology & Hydraulic Analysis",
     ],
   },
 
@@ -55,11 +52,9 @@ const TEAM_MEMBERS = [
     education: "Bachelor, Water and Environmental Eng, ITC",
     work: "Phnom Penh Water Supply Authority (PPWSA), Cambodia",
     specialties: [
-      "Hydrology & flood analysis",
-      "Water resources engineering",
-      "Hydropower planning",
-      "GIS & remote sensing",
-      "Machine learning for water systems",
+      "Water Supply Assessment & Analysis",
+      "Hydraulic & Hydrological Analysis",
+      "GIS & Satellite Image Analysis",
     ],
   },
 
@@ -70,13 +65,7 @@ const TEAM_MEMBERS = [
     role: "Researcher",
     education: "Master, Water Resources Eng, Hohai University, China",
     // work: "Nippon Koei Co Ltd., Tokyo, Japan",
-    specialties: [
-      "Hydrology & flood analysis",
-      "Water resources engineering",
-      "Hydropower planning",
-      "GIS & remote sensing",
-      "Machine learning for water systems",
-    ],
+    specialties: ["Hydrology & Water Resources", "GIS & remote sensing"],
   },
 
   {

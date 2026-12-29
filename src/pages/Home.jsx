@@ -77,9 +77,9 @@ function Home() {
             <br />
             Cambodia Water Intelligence Lab (CWIL) focuses on applied researches
             and develops science-based and data-driven water solutions to
-            address complex challenges in water supply, flood management,
-            infrastructure design, hydropower development, and climate change in
-            Cambodia and Southeast Asia region.
+            address complex challenges in water supply, flood management, water
+            infrastructure, hydropower development, and climate change in
+            Cambodia and nearby regions.
           </p>
           <div className="hero-btns">
             <Link to="/research" className="btn-primary">
@@ -357,8 +357,8 @@ function Home() {
           <h2>Let's Advance Water Solutions Together</h2>
 
           <p>
-            CWIL collaborates with researchers, government agencies, development
-            partners, and industry to deliver science-based and data-driven
+            CWIL collaborates with researchers, government agencies and
+            development partners to deliver science-based and data-driven
             solutions for water resources, flood management, hydropower, climate
             resilience, and geospatial intelligence.
           </p>
@@ -367,8 +367,8 @@ function Home() {
             <div className="contact-item">
               <span>✉</span>
 
-              <a href="mailto:info@cwil.org" className="contact-email">
-                info@cwil.org
+              <a href="mailto:cwil-kh@gmail.com" className="contact-email">
+                cwil-kh@gmail.com
               </a>
             </div>
 

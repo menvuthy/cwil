@@ -10,11 +10,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <div className="footer-logo">
-              <img
-                src={logo}
-                alt="CWIL logo"
-                className="footer-logo-image"
-              />
+              <img src={logo} alt="CWIL logo" className="footer-logo-image" />
               <span>Cambodia Water Intelligence Lab</span>
             </div>
             <p>
@@ -103,7 +99,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <p>© 2027 Cambodia Water Intelligence Lab. All rights reserved.</p>
-          <p>info@cwil.co.kh</p>
+          {/* <p>cwil-kh@gmail.com</p> */}
         </div>
       </div>
     </footer>
