@@ -552,11 +552,18 @@
   overflow: hidden;
   border-radius: 0px;
   min-height: 380px;
+  background: #08182b; /* shown only while the image loads */
 }
+/* Pin the image to every edge so it always covers the whole card */
 .featured-card img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
+  object-position: center;
 
   transition: transform 0.8s ease;
 }
@@ -572,7 +579,13 @@
   justify-content: flex-end;
   padding: 2rem;
   color: white;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.15));
+  /* Darker navy gradient so the text stays readable on busy images */
+  background: linear-gradient(
+    to top,
+    rgba(8, 24, 43, 0.95) 0%,
+    rgba(8, 24, 43, 0.8) 45%,
+    rgba(8, 24, 43, 0.45) 100%
+  );
 }
 
 .project-tag {
@@ -617,7 +630,8 @@
 /* CONTACT */
 .contact-banner {
   position: relative;
-  background-image: url("../../assets/home-bg/contact.jpg");
+  /* Served from public/images/cta-water.webp */
+  background-image: url("/images/cta-water.webp");
   background-size: cover;
   background-position: center;
   /* border-radius: 24px; */
@@ -628,7 +642,8 @@
   text-align: center;
   color: white;
   padding: 3rem 2rem;
-  background: linear-gradient(rgba(8, 24, 43, 0.75), rgba(8, 24, 43, 0.75));
+  /* 65% dark navy overlay keeps the text readable over the photo */
+  background: rgba(8, 24, 43, 0.65);
 }
 .contact-banner h2 {
   font-size: 38px;
@@ -637,7 +652,7 @@
 .contact-banner p {
   max-width: 700px;
   margin: 0 auto 2rem;
-  color: #b4b5b6;
+  color: #dde5ec;
   line-height: 1.8;
   font-size: 18px;
 }
