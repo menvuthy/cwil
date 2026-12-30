@@ -352,6 +352,7 @@
 .summary-row strong {
   font-size: 14px;
   color: #222;
+  text-align: right;
 }
 .summary-block {
   margin-top: 1.25rem;
