@@ -27,7 +27,7 @@ const PROJECT = {
     { label: "Location", value: "Preah Sihanouk City" },
     { label: "Period", value: "2026" },
     { label: "Project Type", value: "Research" },
-    { label: "Theme", value: "Urban Flood Modeling" },
+    { label: "Theme", value: "Urban Flood Hazard" },
   ],
   activities: [
     "2D Flood Modeling (HEC-RAS)",
@@ -46,7 +46,8 @@ const PROJECT = {
     "Sihanoukville has grown rapidly over the past decade. Roads, buildings and other paved surfaces have replaced vegetation, while heavy monsoon rainfall and limited drainage capacity leave low-lying areas exposed. Flooding in June 2025 and June 2026 disrupted transport and affected local communities.",
     "Urban growth and climate change can both alter flooding, but their effects vary from place to place. Local evidence is needed to plan drainage and future development in the city.",
   ],
-  goalsIntro: "This study aimed to:",
+  goalsIntro:
+    "This study aimed to investigate the impacts of urban development and climate change on flood hazards and evaluate the effectiveness of flood countermeasures in Sihanoukville, Cambodia by:",
   goals: [
     "Quantify how urban development and climate change affect flood extent and depth.",
     "Compare flood hazard under present and future extreme rainfall in today's city.",
