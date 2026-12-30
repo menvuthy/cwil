@@ -1,7 +1,7 @@
 import ProjectCardTemplate from "./ProjectCardTemplate";
 
 import Hero from "../../assets/home-bg/purpose/data.png";
-import OverviewImage from "../../assets/research/field/field_9.png";
+import OverviewImage from "../../assets/research/field/field_9.jpg";
 
 const PROJECT = {
   title: "Investing in Infrastructure (3i) Program, Cambodia",

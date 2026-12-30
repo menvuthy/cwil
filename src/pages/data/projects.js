@@ -6,7 +6,7 @@ import imgClimateProjection from "../../assets/research/field/field_5.png";
 import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
 import imgRrcipFloodMap from "../../assets/research/field/field_0.png";
 import imgBridgeHydraulics from "../../assets/research/field/field_2.png";
-import imgGisLayers from "../../assets/research/field/field_9.png";
+import imgGisLayers from "../../assets/research/field/field_9.jpg";
 import imgEra5Temperature from "../../assets/project/field_2.png";
 import imgDataNetwork from "../../assets/home-bg/contact.jpg";
 import imgDischarge from "../../assets/home-bg/purpose/data.png";

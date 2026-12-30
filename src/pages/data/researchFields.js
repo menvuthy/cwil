@@ -70,7 +70,7 @@ import aiOverview from "../../assets/research/field/field_7.png";
 import aiRadarSystem from "../../assets/research/field/field_1.png";
 
 import geoHero from "../../assets/research/hero-banner.png";
-import geoOverview from "../../assets/research/field/field_9.png";
+import geoOverview from "../../assets/research/field/field_9.jpg";
 
 // Card images on the /Research landing page (unchanged from before)
 import card0 from "../../assets/research/field/field_0.png";
@@ -80,7 +80,7 @@ import card4 from "../../assets/research/field/field_4.jpg";
 import card5 from "../../assets/research/field/field_5.png";
 import card6 from "../../assets/research/field/field_6.png";
 import card7 from "../../assets/research/field/field_7.png";
-import card9 from "../../assets/research/field/field_9.png";
+import card9 from "../../assets/research/field/field_9.jpg";
 
 export const RESEARCH_FIELDS = [
   /* ------------------------------------------------------------ */

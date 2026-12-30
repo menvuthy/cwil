@@ -1,7 +1,7 @@
 import ProjectCardTemplate from "./ProjectCardTemplate";
 
 import Hero from "../../assets/project/field_2.png";
-import OverviewImage from "../../assets/research/field/field_9.png";
+import OverviewImage from "../../assets/research/field/field_9.jpg";
 
 const PROJECT = {
   title: "JICA Preparatory Survey for Southern Chattogram Region Water Supply Project",
