@@ -192,11 +192,8 @@ export default function About() {
 
             <h2>Team Members</h2>
 
-            <p>
-              CWIL brings together multidisciplinary expertise in hydrology,
-              geospatial technologies, artificial intelligence, remote sensing,
-              and water-related engineering.
-            </p>
+            {/* <p>
+            </p> */}
           </div>
 
           <div className="team-grid">

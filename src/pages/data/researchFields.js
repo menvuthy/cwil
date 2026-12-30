@@ -54,7 +54,7 @@ import infraRoadBreach from "../../assets/home-bg/home-bg-4.JPG";
 import sourceHero from "../../assets/home-bg.jpg";
 import sourceOverview from "../../assets/home-bg/purpose/data.png";
 
-import hydroHero from "../../assets/research/field/field_4.png";
+import hydroHero from "../../assets/research/field/field_4.jpg";
 import hydroOverview from "../../assets/research/field/field_3.png";
 
 import climateHero from "../../assets/home-bg/home-bg-3.JPG";
@@ -76,7 +76,7 @@ import geoOverview from "../../assets/research/field/field_9.png";
 import card0 from "../../assets/research/field/field_0.png";
 import card2 from "../../assets/research/field/field_2.png";
 import card3 from "../../assets/research/field/field_3.png";
-import card4 from "../../assets/research/field/field_4.png";
+import card4 from "../../assets/research/field/field_4.jpg";
 import card5 from "../../assets/research/field/field_5.png";
 import card6 from "../../assets/research/field/field_6.png";
 import card7 from "../../assets/research/field/field_7.png";
@@ -280,7 +280,15 @@ export const RESEARCH_FIELDS = [
         text: "Provide design values, drawings inputs and technical reports for detailed engineering design.",
       },
     ],
-    tools: ["HEC-RAS", "HEC-HMS", "RRI Model", "iRIC", "GIS", "Landsat / Sentinel-2", "Python"],
+    tools: [
+      "HEC-RAS",
+      "HEC-HMS",
+      "RRI Model",
+      "iRIC",
+      "GIS",
+      "Landsat / Sentinel-2",
+      "Python",
+    ],
     figures: [
       {
         image: infraRoadOvertop,
@@ -385,7 +393,16 @@ export const RESEARCH_FIELDS = [
         text: "Advise on source options, intake and storage requirements, and risk-reduction measures.",
       },
     ],
-    tools: ["HEC-HMS", "HEC-RAS", "Flow Duration Curves", "MODIS", "Landsat / Sentinel-2", "CMIP5 / CMIP6", "GIS", "Python"],
+    tools: [
+      "HEC-HMS",
+      "HEC-RAS",
+      "Flow Duration Curves",
+      "MODIS",
+      "Landsat / Sentinel-2",
+      "CMIP5 / CMIP6",
+      "GIS",
+      "Python",
+    ],
     figures: [],
     relatedProjects: [
       "chattogram-water-supply",
@@ -479,7 +496,14 @@ export const RESEARCH_FIELDS = [
         text: "Compile results into GIS inventories, maps and technical reports.",
       },
     ],
-    tools: ["Python", "GIS", "DEM Analysis", "Flow Duration Curves", "HEC-HMS", "CMIP6 (SSP2-4.5, SSP5-8.5)"],
+    tools: [
+      "Python",
+      "GIS",
+      "DEM Analysis",
+      "Flow Duration Curves",
+      "HEC-HMS",
+      "CMIP6 (SSP2-4.5, SSP5-8.5)",
+    ],
     figures: [],
     relatedProjects: [
       "philippines-hydropower-inventory",
@@ -573,7 +597,16 @@ export const RESEARCH_FIELDS = [
         text: "Provide climate-adjusted design values and recommendations for resilient design.",
       },
     ],
-    tools: ["CMIP5", "CMIP6", "RCP / SSP Scenarios", "ERA5", "Bias Correction", "HEC-HMS", "AWS", "Python"],
+    tools: [
+      "CMIP5",
+      "CMIP6",
+      "RCP / SSP Scenarios",
+      "ERA5",
+      "Bias Correction",
+      "HEC-HMS",
+      "AWS",
+      "Python",
+    ],
     figures: [
       {
         image: climateEra5,
@@ -673,7 +706,16 @@ export const RESEARCH_FIELDS = [
         text: "Check against field data and deliver maps, statistics and monitoring tools.",
       },
     ],
-    tools: ["Landsat", "Sentinel-2", "MODIS", "NDWI", "GSMaP / GPM", "Machine Learning", "Python", "GIS"],
+    tools: [
+      "Landsat",
+      "Sentinel-2",
+      "MODIS",
+      "NDWI",
+      "GSMaP / GPM",
+      "Machine Learning",
+      "Python",
+      "GIS",
+    ],
     figures: [
       {
         image: rsRainfall,
@@ -773,7 +815,14 @@ export const RESEARCH_FIELDS = [
         text: "Package the workflow and train users to apply it in routine monitoring.",
       },
     ],
-    tools: ["Python", "Supervised ML", "Clustering", "Deep Learning (CNN)", "Landsat / Sentinel-2", "AWS"],
+    tools: [
+      "Python",
+      "Supervised ML",
+      "Clustering",
+      "Deep Learning (CNN)",
+      "Landsat / Sentinel-2",
+      "AWS",
+    ],
     figures: [
       {
         image: aiRadarSystem,
@@ -873,7 +922,14 @@ export const RESEARCH_FIELDS = [
         text: "Document the tools and train users to maintain and extend them.",
       },
     ],
-    tools: ["Python", "GIS", "Spatial Databases", "AWS", "Web Mapping", "React"],
+    tools: [
+      "Python",
+      "GIS",
+      "Spatial Databases",
+      "AWS",
+      "Web Mapping",
+      "React",
+    ],
     figures: [],
     relatedProjects: [
       "philippines-hydropower-inventory",

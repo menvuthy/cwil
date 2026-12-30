@@ -1,7 +1,7 @@
 // List thumbnails (also used for social-share images and Related Projects cards)
 import imgKankai from "../../assets/home-bg-2.jpg";
 import imgReservoir from "../../assets/research/field/field_3.png";
-import imgDam from "../../assets/research/field/field_4.png";
+import imgDam from "../../assets/research/field/field_4.jpg";
 import imgClimateProjection from "../../assets/research/field/field_5.png";
 import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
 import imgRrcipFloodMap from "../../assets/research/field/field_0.png";

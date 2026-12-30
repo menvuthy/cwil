@@ -1,7 +1,7 @@
 import ProjectCardTemplate from "./ProjectCardTemplate";
 
 import Hero from "../../assets/research/field/field_9.png";
-import OverviewImage from "../../assets/research/field/field_4.png";
+import OverviewImage from "../../assets/research/field/field_4.jpg";
 
 const PROJECT = {
   title:
