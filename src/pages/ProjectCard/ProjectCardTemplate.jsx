@@ -53,7 +53,7 @@ export default function ProjectCardTemplate({ project }) {
           }
         });
       },
-      { threshold: 0.15 },
+      { threshold: 0.02 },
     );
 
     reveals.forEach((item) => observer.observe(item));

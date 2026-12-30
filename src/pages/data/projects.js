@@ -15,6 +15,7 @@ import imgSatelliteAnalysis from "../../assets/research/hero-banner.jpg";
 import imgCnn from "../../assets/research/field/field_7.jpg";
 import imgGravelRiver from "../../assets/home-bg.jpg";
 import imgPursatFloodMap from "../../assets/home-bg/purpose/flood_map.png";
+import imgSihanoukvilleFlood from "../../assets/project/sihanoukville/card.jpg";
 
 import KankaiRiver from "../ProjectCard/KankaiRiver";
 import SarawakHydropower from "../ProjectCard/SarawakHydropower";
@@ -34,9 +35,21 @@ import OiRiverSediment from "../ProjectCard/OiRiverSediment";
 import IndonesiaCoastalConservation from "../ProjectCard/IndonesiaCoastalConservation";
 import PursatFloodRice from "../ProjectCard/PursatFloodRice";
 import Cambodia3iWaterSupply from "../ProjectCard/Cambodia3iWaterSupply";
+import SihanoukvilleFloodHazard from "../ProjectCard/SihanoukvilleFloodHazard";
 
 // `year` = start year of the assignment (used for grouping/filtering on the Projects page).
 export const PROJECTS = [
+  {
+    slug: "sihanoukville-flood-hazard",
+    title: "Urban Flood Hazard in Preah Sihanouk City",
+    page: SihanoukvilleFloodHazard,
+    country: "Cambodia",
+    year: "2026",
+    theme: "Flood Modeling",
+    type: "Research",
+    image: imgSihanoukvilleFlood,
+    desc: "2D HEC-RAS modeling of how urban growth and climate change affect flooding, and where channel improvements can help.",
+  },
   {
     slug: "kankai-river-morphology",
     title: "Kankai River Morphology Analysis",
