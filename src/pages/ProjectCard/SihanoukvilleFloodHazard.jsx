@@ -15,7 +15,7 @@ import ChannelImprovement from "../../assets/project/sihanoukville/channel-impro
 const PROJECT = {
   title:
     "Impacts of Urbanization and Climate Change on Flood Hazard and Countermeasures in Preah Sihanouk City, Cambodia",
-  period: "2026",
+  period: "May 2026 ~ Aug 2026",
   heroImage: Hero,
   overviewImage: StudyArea,
   overview: [
@@ -25,7 +25,7 @@ const PROJECT = {
   summary: [
     { label: "Country", value: "Cambodia" },
     { label: "Location", value: "Preah Sihanouk City" },
-    { label: "Period", value: "2026" },
+    { label: "Period", value: "May 2026 – Aug 2026" },
     { label: "Project Type", value: "Research" },
     { label: "Theme", value: "Urban Flood Hazard" },
   ],
