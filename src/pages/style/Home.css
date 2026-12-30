@@ -552,10 +552,13 @@
   overflow: hidden;
   border-radius: 0px;
   min-height: 380px;
+}
+/* Scoped to .featured-grid (Home only): the News page also uses .featured-card */
+.featured-grid .featured-card {
   background: #08182b; /* shown only while the image loads */
 }
 /* Pin the image to every edge so it always covers the whole card */
-.featured-card img {
+.featured-grid .featured-card img {
   position: absolute;
   inset: 0;
   display: block;
