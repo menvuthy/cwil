@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import "./style/Research.css";
 
-import Hero from "../assets/research/hero-banner.png";
+import Hero from "../assets/research/hero-banner.jpg";
 import researchImage from "../assets/research/RnD.jpg";
 
 import { RESEARCH_FIELDS } from "./data/researchFields";
@@ -47,12 +47,7 @@ export default function Research() {
         <div className="research-hero-overlay">
           <h1>Research</h1>
 
-          <p>
-            CWIL integrates scientific research, engineering expertise,
-            geospatial intelligence, artificial intelligence, and innovative
-            technologies to address complex water-related challenges in Cambodia
-            and beyond.
-          </p>
+          <p>Explore our research fields, methods, and tools for water challenges</p>
         </div>
       </section>
 

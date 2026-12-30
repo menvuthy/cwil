@@ -1,7 +1,7 @@
-import field0 from "../../assets/research/field/field_6.png";
-import field1 from "../../assets/research/field/field_1.png";
-import field2 from "../../assets/research/field/field_2.png";
-import field3 from "../../assets/research/field/field_3.png";
+import field0 from "../../assets/research/field/field_6.jpg";
+import field1 from "../../assets/research/field/field_1.jpg";
+import field2 from "../../assets/research/field/field_2.jpg";
+import field3 from "../../assets/research/field/field_3.jpg";
 import field4 from "../../assets/project/field_2.png";
 
 export const NEWS = [

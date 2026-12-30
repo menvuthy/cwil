@@ -1,7 +1,7 @@
 import ProjectCardTemplate from "./ProjectCardTemplate";
 
 import Hero from "../../assets/home-bg.jpg";
-import OverviewImage from "../../assets/research/field/field_5.png";
+import OverviewImage from "../../assets/research/field/field_5.jpg";
 
 const PROJECT = {
   title: "Oi River Comprehensive Sediment Management Plan Examination Work",

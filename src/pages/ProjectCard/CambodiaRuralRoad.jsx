@@ -1,7 +1,7 @@
 import ProjectCardTemplate from "./ProjectCardTemplate";
 
-import Hero from "../../assets/research/field/field_0.png";
-import OverviewImage from "../../assets/research/field/field_5.png";
+import Hero from "../../assets/research/field/field_0.jpg";
+import OverviewImage from "../../assets/research/field/field_5.jpg";
 
 const PROJECT = {
   title: "Rural Road Connectivity Improvement Project (RRCIP) in Cambodia",

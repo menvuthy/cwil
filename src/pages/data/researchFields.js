@@ -42,12 +42,12 @@ import {
 
 // Hero / overview / figure images
 import floodHero from "../../assets/home-bg/home-bg-5.jpg";
-import floodOverview from "../../assets/research/field/field_0.png";
+import floodOverview from "../../assets/research/field/field_0.jpg";
 import floodMap from "../../assets/home-bg/purpose/flood_map.png";
 import floodPursat from "../../assets/home-bg/flood_pursat.jpg";
 
 import infraHero from "../../assets/home-bg-2.jpg";
-import infraOverview from "../../assets/research/field/field_2.png";
+import infraOverview from "../../assets/research/field/field_2.jpg";
 import infraRoadOvertop from "../../assets/home-bg/home-bg-6.jpg";
 import infraRoadBreach from "../../assets/home-bg/home-bg-4.JPG";
 
@@ -55,31 +55,31 @@ import sourceHero from "../../assets/home-bg.jpg";
 import sourceOverview from "../../assets/home-bg/purpose/data.png";
 
 import hydroHero from "../../assets/research/field/field_4.jpg";
-import hydroOverview from "../../assets/research/field/field_3.png";
+import hydroOverview from "../../assets/research/field/field_3.jpg";
 
 import climateHero from "../../assets/home-bg/home-bg-3.JPG";
-import climateOverview from "../../assets/research/field/field_5.png";
+import climateOverview from "../../assets/research/field/field_5.jpg";
 import climateEra5 from "../../assets/project/field_2.png";
 
 import rsHero from "../../assets/home-bg/home-bg-7.jpg";
-import rsOverview from "../../assets/research/field/field_6.png";
+import rsOverview from "../../assets/research/field/field_6.jpg";
 import rsRainfall from "../../assets/home-bg/purpose/satelltie_rain.jpg";
 
 import aiHero from "../../assets/home-bg/contact.jpg";
-import aiOverview from "../../assets/research/field/field_7.png";
-import aiRadarSystem from "../../assets/research/field/field_1.png";
+import aiOverview from "../../assets/research/field/field_7.jpg";
+import aiRadarSystem from "../../assets/research/field/field_1.jpg";
 
-import geoHero from "../../assets/research/hero-banner.png";
+import geoHero from "../../assets/research/hero-banner.jpg";
 import geoOverview from "../../assets/research/field/field_9.jpg";
 
 // Card images on the /Research landing page (unchanged from before)
-import card0 from "../../assets/research/field/field_0.png";
-import card2 from "../../assets/research/field/field_2.png";
-import card3 from "../../assets/research/field/field_3.png";
+import card0 from "../../assets/research/field/field_0.jpg";
+import card2 from "../../assets/research/field/field_2.jpg";
+import card3 from "../../assets/research/field/field_3.jpg";
 import card4 from "../../assets/research/field/field_4.jpg";
-import card5 from "../../assets/research/field/field_5.png";
-import card6 from "../../assets/research/field/field_6.png";
-import card7 from "../../assets/research/field/field_7.png";
+import card5 from "../../assets/research/field/field_5.jpg";
+import card6 from "../../assets/research/field/field_6.jpg";
+import card7 from "../../assets/research/field/field_7.jpg";
 import card9 from "../../assets/research/field/field_9.jpg";
 
 export const RESEARCH_FIELDS = [

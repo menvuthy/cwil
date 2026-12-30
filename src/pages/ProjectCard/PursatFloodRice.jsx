@@ -1,7 +1,7 @@
 import ProjectCardTemplate from "./ProjectCardTemplate";
 
 import Hero from "../../assets/home-bg/purpose/flood_map.png";
-import OverviewImage from "../../assets/research/field/field_7.png";
+import OverviewImage from "../../assets/research/field/field_7.jpg";
 
 const PROJECT = {
   title:

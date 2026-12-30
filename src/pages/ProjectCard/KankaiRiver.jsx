@@ -9,23 +9,23 @@ import {
   LinkedinIcon,
 } from "react-share";
 
-import researchImage from "../../assets/research/field/field_0.png";
+import researchImage from "../../assets/research/field/field_0.jpg";
 import Hero from "../../assets/home-bg-2.jpg";
-import MigrationMap from "../../assets/research/field/field_0.png";
-import ErosionDepositionChart from "../../assets/research/field/field_0.png";
+import MigrationMap from "../../assets/research/field/field_0.jpg";
+import ErosionDepositionChart from "../../assets/research/field/field_0.jpg";
 
-import Gallery1 from "../../assets/research/field/field_0.png";
-import Gallery2 from "../../assets/research/field/field_0.png";
-import Gallery3 from "../../assets/research/field/field_0.png";
-import Gallery4 from "../../assets/research/field/field_0.png";
+import Gallery1 from "../../assets/research/field/field_0.jpg";
+import Gallery2 from "../../assets/research/field/field_0.jpg";
+import Gallery3 from "../../assets/research/field/field_0.jpg";
+import Gallery4 from "../../assets/research/field/field_0.jpg";
 
-import MethodologyFigure from "../../assets/research/field/field_0.png";
+import MethodologyFigure from "../../assets/research/field/field_0.jpg";
 
 const PROJECTS = {
   kankai: {
     title:
       "Preparatory / Data Collection Survey for the Promotion of Irrigated Agriculture in Kankai Irrigation Scheme in Nepal",
-    thumbnail: "../../assets/research/field/field_0.png",
+    thumbnail: "../../assets/research/field/field_0.jpg",
     country: "Nepal",
   },
 };

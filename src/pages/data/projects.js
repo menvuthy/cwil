@@ -1,18 +1,18 @@
 // List thumbnails (also used for social-share images and Related Projects cards)
 import imgKankai from "../../assets/home-bg-2.jpg";
-import imgReservoir from "../../assets/research/field/field_3.png";
+import imgReservoir from "../../assets/research/field/field_3.jpg";
 import imgDam from "../../assets/research/field/field_4.jpg";
-import imgClimateProjection from "../../assets/research/field/field_5.png";
+import imgClimateProjection from "../../assets/research/field/field_5.jpg";
 import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
-import imgRrcipFloodMap from "../../assets/research/field/field_0.png";
-import imgBridgeHydraulics from "../../assets/research/field/field_2.png";
+import imgRrcipFloodMap from "../../assets/research/field/field_0.jpg";
+import imgBridgeHydraulics from "../../assets/research/field/field_2.jpg";
 import imgGisLayers from "../../assets/research/field/field_9.jpg";
 import imgEra5Temperature from "../../assets/project/field_2.png";
 import imgDataNetwork from "../../assets/home-bg/contact.jpg";
 import imgDischarge from "../../assets/home-bg/purpose/data.png";
-import imgSatellite from "../../assets/research/field/field_6.png";
-import imgSatelliteAnalysis from "../../assets/research/hero-banner.png";
-import imgCnn from "../../assets/research/field/field_7.png";
+import imgSatellite from "../../assets/research/field/field_6.jpg";
+import imgSatelliteAnalysis from "../../assets/research/hero-banner.jpg";
+import imgCnn from "../../assets/research/field/field_7.jpg";
 import imgGravelRiver from "../../assets/home-bg.jpg";
 import imgPursatFloodMap from "../../assets/home-bg/purpose/flood_map.png";
 
