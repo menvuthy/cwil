@@ -100,12 +100,7 @@ export default function Projects() {
         <div className="projects-hero-overlay">
           <h1>Projects</h1>
 
-          <p>
-            CWIL integrates scientific research, engineering expertise,
-            geospatial intelligence, artificial intelligence, and innovative
-            technologies to address complex water-related challenges in Cambodia
-            and beyond.
-          </p>
+          <p>Explore our water research and engineering projects across Asia and beyond</p>
         </div>
       </section>
 
@@ -150,10 +145,7 @@ export default function Projects() {
             {/* RIGHT: FILTER SUMMARY */}
             <div className="projects-filter-panel">
               <h3>Browse Projects</h3>
-              <p>
-                Filter projects by country or year to explore CWIL's growing
-                research and engineering portfolio.
-              </p>
+              <p>Filter by keyword, country or year.</p>
 
               {/* Search */}
               <div className="filter-group">
