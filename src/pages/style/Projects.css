@@ -484,7 +484,7 @@
 
 /* Filter Panel */
 .projects-filter-panel {
-  padding: 2rem;
+  padding: 1.75rem;
   background: #ffffff;
   border: var(--border-light);
   border-radius: 30px;
@@ -492,26 +492,26 @@
 }
 
 .projects-filter-panel h3 {
-  margin: 0 0 1rem;
+  margin: 0 0 0.6rem;
   color: var(--color-heading);
   font-size: var(--h3-size);
   line-height: 1.25;
 }
 
 .projects-filter-panel p {
-  margin: 0 0 2rem;
+  margin: 0 0 1.4rem;
   color: var(--color-text);
   font-size: var(--p-size);
-  line-height: 1.8;
+  line-height: 1.6;
 }
 
 .filter-group {
-  margin-bottom: 2rem;
+  margin-bottom: 1.4rem;
 }
 
 .filter-title {
   display: block;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.6rem;
   color: var(--color-heading);
   font-size: 15px;
   font-weight: 800;
@@ -522,12 +522,12 @@
 .filter-buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.7rem;
+  gap: 0.5rem;
 }
 
 .filter-buttons button {
   border: 1px solid rgba(11, 79, 140, 0.12);
-  padding: 0.6rem 1rem;
+  padding: 0.4rem 0.9rem;
   color: var(--color-page);
   background: #ffffff;
   border-radius: 999px;
@@ -542,8 +542,9 @@
   background: var(--color-primary);
 }
 .project-search {
+  box-sizing: border-box; /* keep the box inside the panel */
   width: 100%;
-  padding: 0.8rem 1rem;
+  padding: 0.7rem 1rem;
   border: 1px solid rgba(11, 79, 140, 0.15);
   border-radius: 12px;
   font-size: 15px;
@@ -581,15 +582,15 @@
   display: flex;
   align-items: baseline;
   gap: 0.75rem;
-  margin-top: 2rem;
-  padding: 1.4rem;
+  margin-top: 1.4rem;
+  padding: 1rem 1.4rem;
   background: linear-gradient(135deg, #0b2e4f, #123f68);
-  border-radius: 22px;
+  border-radius: 18px;
 }
 
 .project-count-box strong {
   color: #ffffff;
-  font-size: 42px;
+  font-size: 34px;
   line-height: 1;
 }
 
