@@ -5,7 +5,6 @@ import imgDam from "../../assets/research/field/field_4.jpg";
 import imgClimateProjection from "../../assets/research/field/field_5.jpg";
 import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
 import imgRrcipFloodMap from "../../assets/research/field/field_0.jpg";
-import imgBridgeHydraulics from "../../assets/research/field/field_2.jpg";
 import imgGisLayers from "../../assets/research/field/field_9.jpg";
 import imgEra5Temperature from "../../assets/project/field_2.png";
 import imgDataNetwork from "../../assets/home-bg/contact.jpg";
@@ -16,6 +15,7 @@ import imgGravelRiver from "../../assets/home-bg.jpg";
 import imgPursatFloodMap from "../../assets/home-bg/purpose/flood_map.png";
 import imgSihanoukvilleFlood from "../../assets/project/sihanoukville/card.jpg";
 import imgRiverChannel from "../../assets/project/river-channel/card.jpg";
+import imgPasigPotrero from "../../assets/project/pasig-potrero/card.jpg";
 
 import KankaiRiver from "../ProjectCard/KankaiRiver";
 import SarawakHydropower from "../ProjectCard/SarawakHydropower";
@@ -124,8 +124,8 @@ export const PROJECTS = [
     year: "2024",
     theme: "River Engineering",
     type: "Consulting",
-    image: imgBridgeHydraulics,
-    desc: "Design flood, hydraulic, scour, and satellite-based river morphology analysis for a bridge on a degrading river.",
+    image: imgPasigPotrero,
+    desc: "Climate-adjusted flood, hydraulic and pier scour analysis to protect an expressway bridge where the riverbed has dropped 19 m since 2006.",
   },
   {
     slug: "madagascar-irrigation-survey",
