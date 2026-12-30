@@ -12,10 +12,10 @@ import imgDataNetwork from "../../assets/home-bg/contact.jpg";
 import imgDischarge from "../../assets/home-bg/purpose/data.png";
 import imgSatellite from "../../assets/research/field/field_6.jpg";
 import imgSatelliteAnalysis from "../../assets/research/hero-banner.jpg";
-import imgCnn from "../../assets/research/field/field_7.jpg";
 import imgGravelRiver from "../../assets/home-bg.jpg";
 import imgPursatFloodMap from "../../assets/home-bg/purpose/flood_map.png";
 import imgSihanoukvilleFlood from "../../assets/project/sihanoukville/card.jpg";
+import imgRiverChannel from "../../assets/project/river-channel/card.jpg";
 
 import KankaiRiver from "../ProjectCard/KankaiRiver";
 import SarawakHydropower from "../ProjectCard/SarawakHydropower";
@@ -195,14 +195,14 @@ export const PROJECTS = [
   },
   {
     slug: "river-channel-machine-learning",
-    title: "Machine Learning Classification of River Channels",
+    title: "Machine Learning Classification of River Channel Land Cover",
     page: RiverChannelML,
     country: "Japan",
     year: "2022",
     theme: "Remote Sensing",
     type: "Research",
-    image: imgCnn,
-    desc: "Supervised machine learning for automated classification of river channel vegetation from satellite imagery.",
+    image: imgRiverChannel,
+    desc: "Automatic mapping of vegetation, bare ground and water in river channels from four-season satellite images, tested on two rivers with 86.6% and 90.5% accuracy.",
   },
   {
     slug: "oi-river-sediment-management",
