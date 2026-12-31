@@ -56,7 +56,7 @@ export const PROJECTS = [
     page: KankaiRiver,
     country: "Nepal",
     year: "2026",
-    theme: "River Morphology",
+    theme: "Hydrology & River Morphology",
     type: "Research",
     image: imgKankai,
     desc: "Flood modeling, land cover change, soil erosion mapping and satellite-based river morphology for a 1,165 km² river basin in eastern Nepal.",

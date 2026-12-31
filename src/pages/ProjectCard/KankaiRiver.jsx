@@ -31,7 +31,7 @@ const PROJECT = {
     { label: "Project Type", value: "JICA Data Collection Survey" },
     { label: "Basin Area", value: "1,165 km² at the headworks" },
     { label: "Position", value: "Hydrologist / Satellite Image Analyst" },
-    { label: "Theme", value: "River Morphology" },
+    { label: "Theme", value: "Hydrology, Soil Erosion, Land Cover & River Morphology" },
   ],
   activities: [
     "HEC-HMS Rainfall-Runoff Modeling",
