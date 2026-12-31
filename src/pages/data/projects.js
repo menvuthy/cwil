@@ -1,5 +1,5 @@
 // List thumbnails (also used for social-share images and Related Projects cards)
-import imgKankai from "../../assets/home-bg-2.jpg";
+import imgKankai from "../../assets/project/kankai/card.jpg";
 import imgReservoir from "../../assets/research/field/field_3.jpg";
 import imgDam from "../../assets/research/field/field_4.jpg";
 import imgClimateProjection from "../../assets/research/field/field_5.jpg";
@@ -52,14 +52,14 @@ export const PROJECTS = [
   },
   {
     slug: "kankai-river-morphology",
-    title: "Kankai River Morphology Analysis",
+    title: "Kankai River Flood, Erosion and Morphology Study",
     page: KankaiRiver,
     country: "Nepal",
     year: "2026",
     theme: "River Morphology",
     type: "Research",
     image: imgKankai,
-    desc: "Long-term satellite-based analysis of river migration, erosion, deposition, and sediment dynamics.",
+    desc: "Flood modeling, land cover change, soil erosion mapping and satellite-based river morphology for a 1,165 km² river basin in eastern Nepal.",
   },
   {
     slug: "sarawak-cascade-hydropower",

@@ -1,379 +1,112 @@
-import React, { useState, useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
-import "./style/ProjectCard.css";
-import { FaLink } from "react-icons/fa";
-import {
-  FacebookShareButton,
-  LinkedinShareButton,
-  FacebookIcon,
-  LinkedinIcon,
-} from "react-share";
+import ProjectCardTemplate from "./ProjectCardTemplate";
 
-import researchImage from "../../assets/research/field/field_0.jpg";
 import Hero from "../../assets/home-bg-2.jpg";
-import MigrationMap from "../../assets/research/field/field_0.jpg";
-import ErosionDepositionChart from "../../assets/research/field/field_0.jpg";
+import OverviewImage from "../../assets/project/kankai/headworks.jpg";
+import Workflow from "../../assets/project/kankai/workflow.jpg";
+import Flood2025 from "../../assets/project/kankai/flood-2025.png";
+import AnnualMax from "../../assets/project/kankai/annual-max.jpg";
+import LandCover from "../../assets/project/kankai/land-cover.jpg";
+import SoilErosion from "../../assets/project/kankai/soil-erosion.jpg";
+import SoilLoss from "../../assets/project/kankai/soil-loss.png";
+import RiverZones from "../../assets/project/kankai/river-zones.jpg";
+import LandsatWorkflow from "../../assets/project/kankai/landsat-workflow.jpg";
+import BasinMap from "../../assets/project/kankai/basin-map.jpg";
+import Driftwood from "../../assets/project/kankai/driftwood.jpg";
+import FloodMark from "../../assets/project/kankai/flood-mark.jpg";
 
-import Gallery1 from "../../assets/research/field/field_0.jpg";
-import Gallery2 from "../../assets/research/field/field_0.jpg";
-import Gallery3 from "../../assets/research/field/field_0.jpg";
-import Gallery4 from "../../assets/research/field/field_0.jpg";
-
-import MethodologyFigure from "../../assets/research/field/field_0.jpg";
-
-const PROJECTS = {
-  kankai: {
-    title:
-      "Preparatory / Data Collection Survey for the Promotion of Irrigated Agriculture in Kankai Irrigation Scheme in Nepal",
-    thumbnail: "../../assets/research/field/field_0.jpg",
-    country: "Nepal",
-  },
+const PROJECT = {
+  title:
+    "Data Collection Survey for Promotion of Irrigated Agriculture in Kankai Irrigation Scheme, Nepal",
+  period: "Feb 2026 ~ Feb 2027",
+  heroImage: Hero,
+  overviewImage: OverviewImage,
+  overview: [
+    "The Kankai River in eastern Nepal supplies water to about 8,900 ha of farmland and 17,000 farm households. The water is diverted at the Kankai Headworks, a weir completed in 1977. Since 1983, the riverbed just downstream has dropped by about 5 m, and large monsoon floods bring sediment and driftwood that block the intake.",
+    "This study looks at the whole river basin to understand the floods and sediment that reach the headworks. It covers four parts: hydrological and hydraulic analysis, land cover change, soil erosion, and river morphology.",
+  ],
+  summary: [
+    { label: "Country", value: "Nepal" },
+    { label: "Location", value: "Ilam and Jhapa Districts, Koshi Province" },
+    { label: "Period", value: "Feb 2026 – Feb 2027" },
+    { label: "Project Type", value: "JICA Data Collection Survey" },
+    { label: "Basin Area", value: "1,165 km² at the headworks" },
+    { label: "Theme", value: "River Morphology" },
+  ],
+  activities: [
+    "HEC-HMS Rainfall-Runoff Modeling",
+    "Flood Frequency & Climate Change Analysis",
+    "Land Cover Mapping with Sentinel-2",
+    "Soil Erosion Mapping with USLE",
+    "River Morphology Analysis with Landsat",
+  ],
+  outputs: [
+    "Hourly River Discharge (2000–2025)",
+    "Design Floods under Present and Future Climate",
+    "Annual Land Cover Maps (2016–2025)",
+    "Soil Erosion Map of the Basin",
+    "River Zones from Mountains to Plains",
+  ],
+  introduction: [
+    "The Kankai River starts in the hills of the Mahabharat Range, crosses the Siwalik Hills, and flows across the Terai Plain to India. More than 70% of the yearly rain falls between June and September, so the river changes quickly between low flow and large floods.",
+    "On 4–5 October 2025, heavy rain caused the largest flood in recent years. It damaged riverbank protection and a suspension bridge, and it took about one week of manual work to clear sediment and driftwood from the irrigation intake. Planning for the future of the headworks requires a clear picture of how much water and sediment the river can bring.",
+  ],
+  goalsIntro: "The river basin analysis aimed to:",
+  goals: [
+    "Reproduce the October 2025 flood and estimate its peak discharge.",
+    "Determine design floods for the present climate and the 2050s.",
+    "Track land cover change across the basin from 2016 to 2025.",
+    "Map where soil erosion is highest and which areas produce the most sediment.",
+    "Describe how the river's form changes from the mountains to the plains.",
+  ],
+  methodology: [
+    "Hydrology: A HEC-HMS model was built using rainfall observed by Nepal's Department of Hydrology and Meteorology and bias-corrected GPM-IMERG satellite rainfall. Because past discharge records could not be fully verified, the model was calibrated mainly with water levels and flood marks from October 2025. It then simulated hourly discharge for 2000–2025 under the present climate and two scenarios for the 2050s (SSP2-4.5 and SSP5-8.5).",
+    "Land cover: Yearly maps were made from 10 m Sentinel-2 images using Dynamic World, a land cover dataset based on deep learning.",
+    "Soil erosion: The Universal Soil Loss Equation (USLE) estimated average yearly soil loss from five factors: rainfall, soil type, slope, land cover and conservation practice.",
+    "River morphology: Landsat images from 1988 to 2026 were processed with Google Earth Engine and Python to extract river channels and water areas using the Normalized Difference Water Index (NDWI).",
+  ],
+  methodologyImage: Workflow,
+  methodologyCaption:
+    "Workflow of the rainfall-runoff analysis. Figures and photos on this page are from the project's Draft Final Report (JICA Survey Team). Photos of the October 2025 flood: Kankai Irrigation Management Office. Base map of the soil erosion map: Esri, Earthstar Geographics.",
+  findings: [
+    {
+      heading: "The October 2025 flood peaked at about 4,160 m³/s",
+      text: "The model estimates a peak of about 4,160 m³/s near the headworks, well above the 3,000 m³/s used in the original design. Discharge stayed above 400 m³/s for about 30 hours. A separate hydraulic calculation based on the flood mark gave a similar peak of about 4,000 m³/s.",
+      image: Flood2025,
+    },
+    {
+      heading: "Climate change could raise the 100-year flood by up to 16%",
+      text: "The 100-year flood is estimated at about 4,850 m³/s today. By the 2050s, it could rise to about 5,130 m³/s under a medium-emission scenario (SSP2-4.5) or 5,620 m³/s under a high-emission scenario (SSP5-8.5). The chart shows the largest simulated flood of each year from 2000 to 2025, with present rainfall and with rainfall adjusted for each scenario.",
+      image: AnnualMax,
+    },
+    {
+      heading: "Forest cover has stayed stable",
+      text: "Trees cover more than 80% of the mapped area, mostly in the upstream mountains, where they help to limit erosion and slow down runoff. Cropland is found mainly in the lower basin. Some classes vary from year to year, but there was no significant change in the overall land cover between 2016 and 2025.",
+      image: LandCover,
+    },
+    {
+      heading: "Most erosion comes from the upstream mountains",
+      text: "Steep slopes and heavy rain make the mountains the main source of sediment. The middle of the basin mostly carries this sediment downstream, and the flat southern part has very low erosion and is where sediment settles.",
+      image: SoilErosion,
+    },
+    {
+      heading: "28% of the area produces 60% of the soil loss",
+      text: "Areas with high and very high erosion (more than 50 tonnes per hectare per year) cover about 28% of the mapped area but produce about 60% of the estimated soil loss, or 3.1 million tonnes per year. These areas are the most important for understanding the sediment supply to the river.",
+      image: SoilLoss,
+    },
+    {
+      heading: "The river changes form as it leaves the mountains",
+      text: "Below the mountains, the river splits into many shifting channels within a partly confined valley. It then narrows through a confined valley near the headworks, before spreading out again into a wide braided river on the open plain.",
+      image: RiverZones,
+    },
+    {
+      heading: "A satellite record from 1988 to 2026",
+      text: "Images from Landsat 5, 8 and 9 were combined into one long record of the river. This makes it possible to follow channel movement, erosion and deposition in a consistent way, even where field measurements are limited.",
+      image: LandsatWorkflow,
+    },
+  ],
+  gallery: [Driftwood, FloodMark, BasinMap],
 };
 
-// Result1
 export default function KankaiRiver() {
-  const { pathname } = useLocation();
-  const shareUrl = `https://cwil.vercel.app${pathname}`;
-
-  const project = PROJECTS.kankai;
-  const title = project.title;
-  // const thumbnail = project.thumbnail;
-
-  const [selectedImage, setSelectedImage] = useState(null);
-
-  useEffect(() => {
-    const reveals = document.querySelectorAll(".reveal");
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("active");
-          }
-        });
-      },
-      {
-        threshold: 0.15,
-      },
-    );
-
-    reveals.forEach((item) => observer.observe(item));
-
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (e.key === "Escape") {
-        setSelectedImage(null);
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, []);
-
-  useEffect(() => {
-    if (selectedImage) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
-
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [selectedImage]);
-
-  return (
-    <main className="projs-page">
-      {/* HERO BANNER */}
-      <section
-        className="projs-hero"
-        style={{ backgroundImage: `url(${Hero})` }}
-      >
-        <div className="projs-hero-overlay">
-          <h2>
-            Preparatory / Data Collection Survey for the Promotion of Irrigated
-            Agriculture in Kankai Irrigation Scheme in Nepal
-          </h2>
-
-          <p>Feb 2026 ~ Feb 2027</p>
-        </div>
-      </section>
-
-      {/* OVERVIEW */}
-      <section className="projs-section">
-        <div className="container">
-          <div className="projs-overview-grid reveal">
-            <div className="projs-overview-content">
-              <span className="section-kicker">Project Overview</span>
-              {/* <h2>Research & Development</h2> */}
-              <p>
-                CWIL integrates scientific research, engineering expertise,
-                geospatial intelligence, artificial intelligence, and innovative
-                technologies to address complex water-related challenges in
-                Cambodia and beyond.
-              </p>
-
-              <p>
-                We combine hydrological science, environmental engineering,
-                satellite observations, geospatial technologies, and data-driven
-                approaches to support sustainable development and evidence-based
-                decision-making.
-              </p>
-            </div>
-
-            {/* RIGHT IMAGE */}
-            <div className="projs-overview-image">
-              {/* <img src={researchImage} alt="Research and Development" /> */}
-              <img
-                src={researchImage}
-                alt="Research and Development"
-                onClick={() => setSelectedImage(researchImage)}
-                className="clickable-image"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* PROJECT DETAIL */}
-      <section className="proj-detail-section reveal">
-        <div className="container">
-          <div className="proj-detail-layout">
-            {/* LEFT SIDEBAR */}
-            <aside className="proj-sidebar">
-              <h3>Project Summary</h3>
-
-              <div className="summary-grid">
-                <div className="summary-row">
-                  <span>Country</span>
-                  <strong>Nepal</strong>
-                </div>
-
-                <div className="summary-row">
-                  <span>Period</span>
-                  <strong>1988–2025</strong>
-                </div>
-                <div className="summary-row">
-                  <span>Project TYpe</span>
-                  <strong>JICA Yen Loan</strong>
-                </div>
-
-                <div className="summary-row">
-                  <span>Theme</span>
-                  <strong>River Morphology</strong>
-                </div>
-              </div>
-
-              <div className="summary-block">
-                <h4>Activities</h4>
-
-                <ul className="summary-list">
-                  <li>Remote Sensing Analysis</li>
-                  <li>GIS & Spatial Analysis</li>
-                  <li>River Morphology Assessment</li>
-                  <li>Python-based Processing</li>
-                </ul>
-              </div>
-
-              <div className="summary-block">
-                <h4>Key Outputs</h4>
-
-                <ul className="summary-list">
-                  <li>River Extent Maps</li>
-                  <li>Erosion and Deposition Assessment</li>
-                  <li>Channel Migration Analysis</li>
-                  <li>Long-term Change Detection</li>
-                </ul>
-              </div>
-              <div className="share-links">
-                <span className="share-label">Share this post:</span>
-
-                <FacebookShareButton url={shareUrl} quote={title}>
-                  <FacebookIcon size={36} round />
-                </FacebookShareButton>
-
-                <LinkedinShareButton url={shareUrl} title={title}>
-                  <LinkedinIcon size={36} round />
-                </LinkedinShareButton>
-                <button
-                  onClick={() => {
-                    navigator.clipboard.writeText(shareUrl);
-                    alert("Link copied!");
-                  }}
-                  aria-label="Copy Link"
-                >
-                  <FaLink />
-                </button>
-              </div>
-            </aside>
-
-            {/* RIGHT CONTENT */}
-            <div className="proj-content">
-              <section>
-                <h3>Introduction</h3>
-
-                <p>
-                  The Kankai River is a highly dynamic river system located in
-                  eastern Nepal. The river has experienced significant channel
-                  migration, bank erosion, and sediment redistribution over
-                  recent decades due to natural hydrological variability and
-                  intensive monsoon flooding.
-                </p>
-
-                <p>
-                  Understanding long-term river behavior is essential for
-                  watershed management, infrastructure planning, disaster risk
-                  reduction, and sustainable river corridor development.
-                </p>
-              </section>
-
-              {/* GOALS */}
-              <section>
-                <h3>Project Goals</h3>
-
-                <p>
-                  This study aims to investigate long-term morphological changes
-                  of the Kankai River using multi-temporal satellite imagery.
-                  Specific objectives include:
-                </p>
-
-                <ul>
-                  <li>Quantify changes in river extent over time.</li>
-
-                  <li>Assess erosion and deposition dynamics.</li>
-
-                  <li>Identify areas with significant channel migration.</li>
-
-                  <li>Support river corridor management and planning.</li>
-                </ul>
-              </section>
-
-              {/* METHODOLOGY */}
-              <section>
-                <h3>Methodology</h3>
-
-                <p>
-                  Historical Landsat imagery from 1988 to 2025 was processed to
-                  extract annual river extent using the Normalized Difference
-                  Water Index (NDWI).
-                </p>
-
-                <p>
-                  River masks were generated and compared between years to
-                  quantify morphological changes. Areas of erosion and
-                  deposition were identified through spatial overlay analysis,
-                  while long-term channel migration patterns were evaluated
-                  using cumulative river extent maps.
-                </p>
-
-                <img
-                  src={MethodologyFigure}
-                  alt=""
-                  onClick={() => setSelectedImage(MethodologyFigure)}
-                  className="clickable-image"
-                />
-
-                <figcaption>
-                  Workflow for river extent extraction and morphological change
-                  assessment.
-                </figcaption>
-              </section>
-
-              {/* RESULTS */}
-              <section>
-                <h3>Key Findings</h3>
-
-                <h4>River Migration Dynamics</h4>
-
-                <p>
-                  Analysis of multi-decadal satellite imagery revealed
-                  substantial channel migration, particularly within the middle
-                  reaches of the study area.
-                </p>
-
-                <img
-                  src={MigrationMap}
-                  alt=""
-                  onClick={() => setSelectedImage(MigrationMap)}
-                  className="clickable-image"
-                />
-
-                <h4>Erosion and Deposition Patterns</h4>
-
-                <p>
-                  The river experienced alternating periods of erosion and
-                  deposition, indicating highly dynamic geomorphic processes.
-                </p>
-
-                <img
-                  src={ErosionDepositionChart}
-                  alt=""
-                  onClick={() => setSelectedImage(ErosionDepositionChart)}
-                  className="clickable-image"
-                />
-              </section>
-
-              {/* GALLERY */}
-              <section>
-                <h3>Project Gallery</h3>
-
-                <div className="gallery-grid">
-                  <img
-                    src={Gallery1}
-                    alt=""
-                    className="clickable-image"
-                    onClick={() => setSelectedImage(Gallery1)}
-                  />
-
-                  <img
-                    src={Gallery2}
-                    alt=""
-                    className="clickable-image"
-                    onClick={() => setSelectedImage(Gallery2)}
-                  />
-
-                  <img
-                    src={Gallery3}
-                    alt=""
-                    className="clickable-image"
-                    onClick={() => setSelectedImage(Gallery3)}
-                  />
-
-                  <img
-                    src={Gallery4}
-                    alt=""
-                    className="clickable-image"
-                    onClick={() => setSelectedImage(Gallery4)}
-                  />
-                </div>
-              </section>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-
-      {selectedImage && (
-        <div className="lightbox" onClick={() => setSelectedImage(null)}>
-          <img
-            src={selectedImage}
-            alt="Fullscreen"
-            className="lightbox-image"
-            onClick={(e) => e.stopPropagation()}
-          />
-
-          <button
-            className="lightbox-close"
-            onClick={() => setSelectedImage(null)}
-          >
-            ✕
-          </button>
-        </div>
-      )}
-    </main>
-  );
+  return <ProjectCardTemplate project={PROJECT} />;
 }
