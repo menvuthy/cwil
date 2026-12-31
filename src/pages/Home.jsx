@@ -8,33 +8,6 @@ import cwilImage from "../assets/CWIL.svg";
 import sloganImage from "../assets/home-bg/slogan.png";
 import purposeImage from "../assets/home-bg/flood_pursat.jpg";
 
-const PROJECTS = [
-  {
-    title: "Sarawak Hydropower Development Study",
-    category: "Recent Studies",
-    image: "../assets/home-bg/field/field_0.png",
-    desc: "Assessment of reservoir and hydropower development options.",
-  },
-  {
-    title: "Cambodia Flood Risk Assessment",
-    category: "Flood",
-    image: "../assets/home-bg/field/field_0.png",
-    desc: "Flood hazard mapping using remote sensing and hydrological modelling.",
-  },
-  {
-    title: "Kankai Hydropower Basin Analysis",
-    category: "Hydropower",
-    image: "../assets/home-bg/field/field_0.png",
-    desc: "HEC-HMS and GIS-based hydropower planning.",
-  },
-  {
-    title: "Water Supply and Climate Resilience",
-    category: "Water Supply",
-    image: "../assets/home-bg/field/field_0.png",
-    desc: "Analysis of water resources under climate change scenarios.",
-  },
-];
-
 const latestNews = NEWS.slice(0, 3);
 
 function Home() {
@@ -323,7 +296,7 @@ function Home() {
 
           <div className="featured-grid">
             {FEATURED_PROJECTS.map((project) => (
-              <div key={project.id} className="featured-card reveal">
+              <div key={project.slug} className="featured-card reveal">
                 <img src={project.image} alt={project.title} />
 
                 <div className="featured-overlay">
@@ -334,7 +307,7 @@ function Home() {
                   <p>{project.description}</p>
 
                   <Link
-                    to={`/projects/${project.slug}`}
+                    to={`/Projects/${project.slug}`}
                     className="project-btn"
                   >
                     Learn More →

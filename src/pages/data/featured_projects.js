@@ -1,61 +1,48 @@
-import field0 from "../../assets/research/field/field_0.jpg";
-import field1 from "../../assets/research/field/field_1.jpg";
-import field2 from "../../assets/research/field/field_2.jpg";
-import field3 from "../../assets/research/field/field_3.jpg";
+import { PROJECTS } from "./projects";
 
-export const FEATURED_PROJECTS = [
+// Projects shown on the Home page, in display order.
+// Title and image come from projects.js; the text here is a short version that fits the card.
+const FEATURED = [
   {
-    id: 1,
-    slug: "kankai-river-morphology",
-    category: "Flood",
-    title: "Mekong Flood Early Warning System",
-    image: field0,
+    slug: "sihanoukville-flood-hazard",
+    category: "Urban Flooding",
     description:
-      "Real-time flood forecasting and early warning system for the Lower Mekong Basin.",
+      "How urban growth and climate change affect flooding in one of Cambodia's fastest-changing cities.",
   },
   {
-    id: 2,
-    slug: "kankai-river-morphology",
-    category: "Water Supply",
-    title: "Tonle Sap Water Source Study",
-    image: field2,
+    slug: "cambodia-rural-road-connectivity",
+    category: "Flood & Drainage",
     description:
-      "Assessment of surface and groundwater resources for regional water supply.",
+      "Flood and drainage analysis for 38 rural roads around the Tonle Sap Lake.",
   },
   {
-    id: 3,
     slug: "kankai-river-morphology",
-    category: "Recent Studies",
-    title: "National Flood Hazard Mapping",
-    image: field3,
+    category: "Hydrology & River Morphology",
     description:
-      "National-scale flood hazard mapping supporting climate resilience planning.",
+      "Flood modeling, soil erosion and river change in a 1,165 km² basin in eastern Nepal.",
   },
   {
-    id: 4,
-    slug: "kankai-river-morphology",
-    category: "Water Supply",
-    title: "Tonle Sap Water Source Study",
-    image: field2,
+    slug: "pasig-potrero-bridge",
+    category: "River Engineering",
     description:
-      "Assessment of surface and groundwater resources for regional water supply.",
+      "Flood and scour analysis to protect an expressway bridge in the Philippines.",
   },
   {
-    id: 5,
-    slug: "kankai-river-morphology",
+    slug: "sarawak-cascade-hydropower",
     category: "Hydropower",
-    title: "Hydropower Basin Land Cover Change",
-    image: field1,
     description:
-      "20-year land cover analysis supporting hydropower planning and reservoir management.",
+      "GIS-based screening of run-of-river hydropower sites in the Balui River Basin, Malaysia.",
   },
   {
-    id: 6,
-    slug: "kankai-river-morphology",
-    category: "Recent Studies",
-    title: "National Flood Hazard Mapping",
-    image: field3,
+    slug: "river-channel-machine-learning",
+    category: "Remote Sensing & AI",
     description:
-      "National-scale flood hazard mapping supporting climate resilience planning.",
+      "Automatic mapping of river vegetation in Japan from four-season satellite images.",
   },
 ];
+
+export const FEATURED_PROJECTS = FEATURED.map((item) => {
+  const project = PROJECTS.find(({ slug }) => slug === item.slug);
+  if (!project) throw new Error(`Unknown featured project: ${item.slug}`);
+  return { ...item, title: project.title, image: project.image };
+});

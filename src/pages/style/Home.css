@@ -547,6 +547,12 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
+/* Two columns on tablets so longer project titles fit inside the cards */
+@media (max-width: 1100px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 .featured-card {
   position: relative;
   overflow: hidden;
