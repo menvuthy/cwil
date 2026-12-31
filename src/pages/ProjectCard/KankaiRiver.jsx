@@ -30,6 +30,7 @@ const PROJECT = {
     { label: "Period", value: "Feb 2026 – Feb 2027" },
     { label: "Project Type", value: "JICA Data Collection Survey" },
     { label: "Basin Area", value: "1,165 km² at the headworks" },
+    { label: "Position", value: "Hydrologist / Satellite Image Analyst" },
     { label: "Theme", value: "River Morphology" },
   ],
   activities: [
@@ -48,7 +49,7 @@ const PROJECT = {
   ],
   introduction: [
     "The Kankai River starts in the hills of the Mahabharat Range, crosses the Siwalik Hills, and flows across the Terai Plain to India. More than 70% of the yearly rain falls between June and September, so the river changes quickly between low flow and large floods.",
-    "On 4–5 October 2025, heavy rain caused the largest flood in recent years. It damaged riverbank protection and a suspension bridge, and it took about one week of manual work to clear sediment and driftwood from the irrigation intake. Planning for the future of the headworks requires a clear picture of how much water and sediment the river can bring.",
+    "On 4–5 October 2025, heavy rain caused one of the largest floods in recent years. It damaged riverbank protection and a suspension bridge, and it took about one week of manual work to clear sediment and driftwood from the irrigation intake. Planning for the future of the headworks requires a clear picture of how much water and sediment the river can bring.",
   ],
   goalsIntro: "The river basin analysis aimed to:",
   goals: [
