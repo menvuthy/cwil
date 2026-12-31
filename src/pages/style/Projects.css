@@ -85,7 +85,17 @@
 
   text-align: center;
   color: var(--color-white);
-  background: rgba(7, 25, 43, 0.72);
+  background: rgba(7, 25, 43, 0.5);
+}
+
+.projects-hero-credit {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 11px;
+  line-height: 1.4;
 }
 
 .projects-hero-tag {

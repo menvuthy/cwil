@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { PROJECTS } from "./data/projects";
 import "./style/Projects.css";
 
-import Hero from "../assets/project/hero-bg.jpg";
+import Hero from "../assets/project/projects-hero-flooded-plain.jpg";
 import ProjectsMap from "./components/ProjectsMap";
 
 export default function Projects() {
@@ -102,6 +102,10 @@ export default function Projects() {
 
           <p>Explore our water research and engineering projects across Asia and beyond</p>
         </div>
+
+        <span className="projects-hero-credit">
+          Contains modified Copernicus Sentinel data 2025
+        </span>
       </section>
 
       {/* INTERACTIVE MAP + PROJECTS */}
