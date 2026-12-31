@@ -114,7 +114,7 @@ export const PROJECTS = [
     theme: "Flood & Drainage",
     type: "Consulting",
     image: imgRrcipFloodMap,
-    desc: "Climate-resilient drainage design for 38 rural roads and over 1,200 culverts in the Tonle Sap region.",
+    desc: "Flood, climate change and drainage analysis for 38 rural roads and over 1,200 culverts around Cambodia's Tonle Sap Lake.",
   },
   {
     slug: "pasig-potrero-bridge",
