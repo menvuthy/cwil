@@ -9,11 +9,16 @@ import {
   FacebookIcon,
   LinkedinIcon,
 } from "react-share";
+import ArticleBlock, { ArticleSource } from "./components/ArticleBlock";
 import "./style/NewsArticle.css";
 
 export default function NewsArticle() {
   const { slug } = useParams();
   const { pathname } = useLocation();
+
+  const [fullscreenImage, setFullscreenImage] = useState(null);
+  // Detailed figures open larger on phones, so readers can swipe across them.
+  const [isDetailed, setIsDetailed] = useState(false);
 
   const article = NEWS.find((item) => item.slug === slug);
 
@@ -28,10 +33,9 @@ export default function NewsArticle() {
 
   const shareUrl = `https://cwil.vercel.app${pathname}`;
 
-  const [fullscreenImage, setFullscreenImage] = useState(null);
-
-  const openFullscreen = (image) => {
+  const openFullscreen = (image, detailed = false) => {
     setFullscreenImage(image);
+    setIsDetailed(detailed);
   };
 
   const closeFullscreen = () => {
@@ -74,31 +78,31 @@ export default function NewsArticle() {
           <div className="container article-layout">
             <article className="article-content">
               <div className="article-summary">{article.summary}</div>
+
+              {article.takeaways && (
+                <section className="article-takeaways">
+                  <h3>Key takeaways</h3>
+                  <ol>
+                    {article.takeaways.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ol>
+                </section>
+              )}
+
               <div className="article-body">
                 {Array.isArray(article.content)
-                  ? article.content.map((block, index) => {
-                      if (block.type === "paragraph") {
-                        return <p key={index}>{block.text}</p>;
-                      }
-
-                      if (block.type === "image") {
-                        return (
-                          <figure key={index} className="article-figure">
-                            <img
-                              src={block.src}
-                              alt={block.caption || ""}
-                              onClick={() => openFullscreen(block.src)}
-                            />
-
-                            <figcaption>{block.caption}</figcaption>
-                          </figure>
-                        );
-                      }
-
-                      return null;
-                    })
+                  ? article.content.map((block, index) => (
+                      <ArticleBlock
+                        key={index}
+                        block={block}
+                        onOpenImage={openFullscreen}
+                      />
+                    ))
                   : article.content}
               </div>
+
+              {article.source && <ArticleSource source={article.source} />}
             </article>
 
             <aside className="article-sidebar">
@@ -116,7 +120,7 @@ export default function NewsArticle() {
                 </div>
 
                 <div className="meta-item">
-                  <strong>Author</strong>
+                  <strong>{article.source ? "Summary by" : "Author"}</strong>
                   <span>{article.author}</span>
                 </div>
 
@@ -124,6 +128,26 @@ export default function NewsArticle() {
                   <strong>Read Time</strong>
                   <span>{article.readTime}</span>
                 </div>
+
+                {article.source?.researchBy && (
+                  <div className="meta-item">
+                    <strong>Research by</strong>
+                    <span>{article.source.researchBy}</span>
+                  </div>
+                )}
+
+                {article.source && (
+                  <div className="meta-item">
+                    <strong>Original Paper</strong>
+                    <a
+                      href={article.source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {article.source.journal} ({article.source.year})
+                    </a>
+                  </div>
+                )}
               </div>
 
               <div className="article-card">
@@ -155,7 +179,10 @@ export default function NewsArticle() {
       </div>
 
       {fullscreenImage && (
-        <div className="fullscreen-overlay" onClick={closeFullscreen}>
+        <div
+          className={`fullscreen-overlay${isDetailed ? " detailed" : ""}`}
+          onClick={closeFullscreen}
+        >
           <img
             src={fullscreenImage}
             alt="Full Screen"
