@@ -16,8 +16,171 @@ import hydropowerDrop from "../../assets/news/reservoir-hydropower/water-drop.pn
 import hydropowerFig1a from "../../assets/news/reservoir-hydropower/paper-fig1a.jpg";
 import hydropowerFig3a from "../../assets/news/reservoir-hydropower/paper-fig3a.jpg";
 import hydropowerFig5c from "../../assets/news/reservoir-hydropower/paper-fig5c.jpg";
+import floodPulseTitle from "../../assets/news/tonle-sap-flood-pulse/title-lake.jpg";
+import floodPulseRiver from "../../assets/news/tonle-sap-flood-pulse/river-changes-direction.png";
+import floodPulseFig1ab from "../../assets/news/tonle-sap-flood-pulse/paper-fig1ab.jpg";
+import floodPulseFig5 from "../../assets/news/tonle-sap-flood-pulse/paper-fig5.jpg";
 
 export const NEWS = [
+  {
+    id: 16,
+    slug: "upstream-dams-tonle-sap-flood",
+    featured: true,
+    category: "Research Summary",
+    image: floodPulseTitle,
+    date: "January 2, 2027",
+    readTime: "5 min read",
+    title: "Upstream Dams Could Weaken the Yearly Flood That Fills Tonle Sap Lake",
+    summary:
+      "A 2018 study used computer models to test what could happen if dams hold back part of the Mekong's yearly flood. In the most extreme tests, the Tonle Sap River almost stopped flowing back into the lake.",
+    author: "CWIL Research Team",
+
+    takeaways: [
+      "Every rainy season, the Mekong pushes water up the Tonle Sap River and into the lake. Dams that hold back the flood could weaken this.",
+      "If the flood peak were cut in half, the flooded area around the lake in August to October could shrink by about 23%.",
+      "If the peak were cut in half and also came one month late, the river could almost stop changing direction.",
+      "Not every place would get drier. Some areas next to the lake and in the middle of the Mekong Delta could be under water for longer.",
+    ],
+
+    content: [
+      { type: "heading", text: "What is the problem?" },
+      {
+        type: "paragraph",
+        text: "The Mekong rises and falls once a year. Heavy rain makes it very high in the rainy season, and it is low in the dry season. Scientists call this yearly rise and fall the “flood pulse”. It brings water and rich mud to farms, fish and wetlands.",
+      },
+      {
+        type: "paragraph",
+        text: "The flood pulse also does something unusual in Cambodia. In the rainy season, the high Mekong pushes water up the Tonle Sap River and into Tonle Sap Lake. In the dry season, the river turns around and the lake drains back into the Mekong. This helps to support one of the world's largest freshwater fisheries.",
+      },
+      {
+        type: "image",
+        src: floodPulseRiver,
+        wide: true,
+        alt: "Two simple maps. In the rainy season, the Tonle Sap River flows from Phnom Penh to the lake and the lake grows. In the dry season, it flows from the lake to the Mekong and the lake shrinks.",
+        caption:
+          "The Tonle Sap River changes direction during the year. The drawing is simplified and not to scale.",
+        credit: "Illustration: CWIL",
+      },
+      {
+        type: "paragraph",
+        text: "Dams can change this pattern. Hydropower dams often store water in the rainy season and release it in the dry season. The river's high flow becomes lower, and its low flow becomes higher. When the study was written, a few large dams were being built on the lower Mekong, about a dozen more were planned on the main river, and over a hundred on the rivers that join it.",
+      },
+
+      { type: "heading", text: "What did the researchers find?" },
+      {
+        type: "paragraph",
+        text: "The team did not study one real dam. They used computer models of the river and changed the flow near Stung Treng, in northern Cambodia. They cut the highest flow of the year, called the flood peak, by 10%, 20%, 30%, 40% and 50%. The water held back was released at other times of the year. In some tests, the peak also came one month early or one month late.",
+      },
+      {
+        type: "bars",
+        title: "How much smaller the flooded area around Tonle Sap Lake could be, August to October",
+        unit: "%",
+        max: 30,
+        items: [
+          { label: "Peak cut by 10%", value: 4.6 },
+          { label: "Peak cut by 20%", value: 8.6 },
+          { label: "Peak cut by 30%", value: 12.5 },
+          { label: "Peak cut by 40%", value: 17.8 },
+          { label: "Peak cut by 50%", value: 23.1, highlight: true },
+        ],
+        caption:
+          "Results for an average year. Chart by CWIL, using numbers from Pokhrel et al. (2018).",
+      },
+      {
+        type: "paragraph",
+        text: "In the dry season, the opposite happens. Because dams release more water then, the flooded area around the lake in April to June could grow by about 3% to 36%.",
+      },
+      {
+        type: "paragraph",
+        text: "The Tonle Sap River itself could change even more. The results cover a wide range, because the tests go from a small change to a very large one:",
+      },
+      {
+        type: "stats",
+        items: [
+          { value: "14–87%", label: "less water could flow back into the lake, measured where the river meets the lake" },
+          { value: "Up to 38 days", label: "later start of the flow into the lake" },
+          { value: "Up to 51 days", label: "shorter time when the river flows into the lake" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "In an average year, the flow into the lake almost stopped when the peak was cut by half and came one month late. In a dry year like 1998, cutting the peak by half was enough to stop it, even without a delay.",
+      },
+      {
+        type: "image",
+        src: floodPulseFig5,
+        wide: true,
+        figure: "Figure 5",
+        alt: "Six maps from the paper of Tonle Sap Lake and the Mekong Delta. The first shows normal flooding. The other five show the change when the flood peak is cut by 10 to 50 percent, with red around the lake and blue in the middle of the delta becoming stronger.",
+        caption:
+          "Map (a) shows how many months a year each place is normally under water. Maps (b) to (f) show the change, in months, when the flood peak is cut by 10% to 50%. Red places are flooded for less time, and blue places for more time. The star marks where the flow was changed. The coloured boxes mark areas that the paper discusses.",
+      },
+
+      { type: "heading", text: "Why does it matter?" },
+      {
+        type: "paragraph",
+        text: "Many people and animals depend on the flood coming at the right time and staying for the right number of months. The researchers warn that changes to the flood pulse could harm nature and make it harder for the region to produce enough food.",
+      },
+      {
+        type: "paragraph",
+        text: "The effects would not be the same everywhere. Places that are normally flooded for about six months a year may change the least in an average year. Places flooded for only about one month could be flooded less often. In the Mekong Delta, the middle part could be flooded for longer, while many lower areas away from the main rivers could be flooded for less time.",
+      },
+
+      { type: "heading", text: "What about Cambodia?" },
+      {
+        type: "paragraph",
+        text: "Cambodia is at the centre of this study. The area around Tonle Sap Lake and the land along the Mekong above Phnom Penh could both lose part of their yearly flood. In dry years, some of these places could be flooded for up to five months less, or even more than that.",
+      },
+      {
+        type: "paragraph",
+        text: "In our view, a smaller flood is not simply good news. It may lower the risk of damage in some places, but the same flood also feeds the lake, its fish and the farms around it. The study did not measure how many fish or how much rice could be lost.",
+      },
+
+      { type: "heading", text: "What can be done?" },
+      {
+        type: "paragraph",
+        text: "The paper does not give a list of actions. It says that its results matter for planning hydropower that also protects food and nature. In our view, these steps would help:",
+      },
+      {
+        type: "list",
+        items: [
+          { title: "Look at all the dams together.", text: "Many dams can add up to one large change in the river." },
+          { title: "Protect the timing of the flood, not just its size.", text: "In the tests, a late peak made the effect on the Tonle Sap River stronger." },
+          { title: "Plan for dry years.", text: "This is when the flow into the lake is most at risk." },
+          { title: "Share dam and river data.", text: "The researchers had no information on how the planned dams would be run." },
+        ],
+      },
+      {
+        type: "callout",
+        title: "How sure are these numbers?",
+        text: "They show what could happen, not what will happen. The tests do not describe any real dam, and the biggest changes come from the most extreme tests. The model matched measured water levels well at the lake and Phnom Penh, but less well in the lower delta, and it did not include sea tides. The researchers also ask for caution because they did not have detailed maps of the lake bed. The study is from 2018 and uses climate data from 1981 to 2010, so it does not show what newer dams have done since.",
+      },
+      {
+        type: "image",
+        src: floodPulseFig1ab,
+        wide: true,
+        figure: "Figure 1a and 1b",
+        alt: "Two maps from the paper side by side, showing how many months a year places are under water around Tonle Sap Lake and the Mekong Delta. The satellite map shows mostly short floods. The model map shows longer floods near the lake and in the delta.",
+        caption:
+          "A check of the model. Both maps show how many months a year each place is under water, from light brown (about 1 month) to dark blue (11 months or more). The satellite map is on the left and the model is on the right. They agree on where floods happen, but the model shows longer floods in many places. Satellites can also miss water under trees and plants.",
+      },
+    ],
+
+    source: {
+      authors: "Pokhrel, Y., Shin, S., Lin, Z., Yamazaki, D. & Qi, J.",
+      researchBy: "Pokhrel et al.",
+      year: 2018,
+      title:
+        "Potential Disruption of Flood Dynamics in the Lower Mekong River Basin Due to Upstream Flow Regulation",
+      journal: "Scientific Reports",
+      details: "8, 17767",
+      url: "https://doi.org/10.1038/s41598-018-35823-4",
+      figureCredit:
+        "Figures marked “From the paper” are © The Author(s) 2018, used under the CC BY 4.0 licence (creativecommons.org/licenses/by/4.0). Figure 5 is shown in full. Figure 1a and 1b are cut from the full figure, with nothing else changed. The title background is part of Figure 1a, darkened behind the title.",
+      note: "CWIL wrote this summary in simple words for general readers. CWIL did not carry out the study, and the authors have not reviewed this summary.",
+    },
+  },
+
   {
     id: 15,
     slug: "dams-without-turbines-hydropower",
