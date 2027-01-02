@@ -11,7 +11,7 @@ import paperFig4a from "../../assets/news/reservoir-sedimentation/paper-fig4a.jp
 import paperExtFig8 from "../../assets/news/reservoir-sedimentation/paper-ext8.jpg";
 import reservoirFill from "../../assets/news/reservoir-sedimentation/how-it-fills.png";
 import reservoirKampingPuoy from "../../assets/news/reservoir-sedimentation/kamping-puoy.jpg";
-import hydropowerTitle from "../../assets/news/reservoir-hydropower/title-dam.jpg";
+import hydropowerTitle from "../../assets/news/reservoir-hydropower/title-map.jpg";
 import hydropowerDrop from "../../assets/news/reservoir-hydropower/water-drop.png";
 import hydropowerFig1a from "../../assets/news/reservoir-hydropower/paper-fig1a.jpg";
 import hydropowerFig3a from "../../assets/news/reservoir-hydropower/paper-fig3a.jpg";
@@ -170,7 +170,7 @@ export const NEWS = [
       details: "14, e2026EF008836",
       url: "https://doi.org/10.1029/2026EF008836",
       figureCredit:
-        "Figures marked “From the paper” are © 2026 The Author(s), used under the CC BY 4.0 licence (creativecommons.org/licenses/by/4.0). Each is one part cut from the full figure, with nothing else changed.",
+        "Figures marked “From the paper” are © 2026 The Author(s), used under the CC BY 4.0 licence (creativecommons.org/licenses/by/4.0). Each is one part cut from the full figure, with nothing else changed. The title background is part of Figure 3a, darkened behind the title.",
       note: "CWIL wrote this summary in simple words for general readers. CWIL did not carry out the study, and the authors have not reviewed this summary.",
     },
   },

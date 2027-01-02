@@ -58,12 +58,23 @@ T=.claude/skills/research-summary/pdf_tool.py
 "$V/Scripts/python" $T crop paper.pdf 4 0.05 0.10 0.95 0.48 out.jpg  # page, then left top right bottom as fractions
 ```
 
-- View every crop. Nothing may be cut off, including the legend, axis labels and panel letter. Cropping is the only change allowed to a paper's figure.
+- View every crop. Nothing may be cut off, including the legend, axis labels and panel letter. Cropping is the only change allowed to a figure shown in the article body. The title background has its own rules below.
 - Paper's figures: set `figure: "Figure 1b"`, `wide: true`, `alt`, and a `caption` that explains the colours in simple words. No `credit` under each image. Put one line in `source.figureCredit`.
 - CWIL's own images: a short `credit`, such as "Chart: CWIL, based on Liu et al. (2026)". Any Copernicus image needs "contains modified Copernicus Sentinel data <year>".
-- Title background (`image`): about 2000 x 1000, no text in it, suited to the topic. It is darkened and has white text on top. Vary it between articles, and do not use a satellite image every time.
+- Title background (`image`): see "Title background" below.
 - Never present an AI-generated picture as a real place or as data. Label it "AI-generated illustration".
 - Anaconda's Python (`$LOCALAPPDATA/anaconda3/python.exe`) has matplotlib for charts.
+
+### Title background
+
+Use a real image from the paper that shows at a glance what the research is about. Do not draw an illustration for it: the user has rejected one. The model is `title-map.jpg` in `src/assets/news/reservoir-hydropower/`, cut from the paper's world map of reservoirs.
+
+- Choose the figure first. Best is a map or photo that fills the frame with the study's own data, such as a map with a coloured dot for every reservoir. Line charts, bar charts, flow diagrams and figures made of many small panels do not work.
+- Crop to about 2:1 and leave out the panel letter, legend, axis labels and all other text. Keep the busiest part of the data, and Southeast Asia if the map is global. Here it is right to cut off parts of the figure.
+- Crop from the PDF at 2400 pixels wide: add `2400` after the output name in the `crop` command. Save it as a separate file, `title-<subject>.jpg`, under about 500 KB. Do not recolour or retouch it: the page darkens it by itself.
+- The licence rules in step 2 apply here too. Add to `source.figureCredit`: "The title background is part of Figure 3a, darkened behind the title."
+- If the paper's figures cannot be used, or none suits, use a map CWIL makes from open data or from the paper's numbers, or a real photo that CWIL may use. Say in the review which one it is and why.
+- The same image is the card on `/News`, where it is not darkened. Check it at about 2560 and 390 pixels wide and as a card: the title is easy to read, no cut-off letters show, and the subject is recognisable.
 
 ## 5. Add the entry
 
@@ -75,7 +86,7 @@ Normally only `articles.js` and the new image folder change. If a new block type
 
 - Lint: `npx eslint src/pages/data/articles.js`.
 - Build. Vike fails if the drive letter is lowercase, so from PowerShell run: `cmd /c "cd /d ""%CD:c:=C:%"" & npm run build"`. Output is in `dist/client`.
-- Look at the built article at desktop and phone width, and at `/News`. If a CSS or component file changed, also compare an older article before and after.
+- Look at the built article at desktop and phone width, and at `/News`, including the title background checks in step 4. If a CSS or component file changed, also compare an older article before and after.
 - Compare every number in the built article with the paper once more.
 
 ## 7. Review, then publish
@@ -83,7 +94,7 @@ Normally only `articles.js` and the new image folder change. If a new block type
 Do not commit before this. Send one short message with:
 
 1. The title, the summary and how to preview it: `npm run dev`, then `http://localhost:3000/News/<slug>`.
-2. The licence, and which figures were used or left out because of it.
+2. The licence, and which figures were used or left out because of it, including the title background.
 3. A table of every number in the article with its page in the paper.
 4. Anything uncertain, and anything that is CWIL's view and not the paper's.
 5. As the last paragraph, one question: whether to commit the article to main and push it, which updates the live site.
