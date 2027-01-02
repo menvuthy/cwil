@@ -1,7 +1,7 @@
 // List thumbnails (also used for social-share images and Related Projects cards)
 import imgKankai from "../../assets/project/kankai/card.jpg";
 import imgSarawak from "../../assets/project/sarawak/card.jpg";
-import imgDam from "../../assets/research/field/field_4.jpg";
+import imgPhilippines from "../../assets/project/philippines-hydropower/card.jpg";
 import imgClimateProjection from "../../assets/research/field/field_5.jpg";
 import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
 import imgRrcipFloodMap from "../../assets/research/field/field_0.jpg";
@@ -74,14 +74,14 @@ export const PROJECTS = [
   },
   {
     slug: "philippines-hydropower-inventory",
-    title: "Hydropower Potential Site Inventory in the Philippines",
+    title: "Hydropower Potential Assessment and Resource Inventory in the Philippines",
     page: PhilippinesHydropowerInventory,
     country: "Philippines",
     year: "2025",
-    theme: "Hydropower",
+    theme: "Hydropower & River Analysis",
     type: "Consulting",
-    image: imgDam,
-    desc: "Nationwide GIS inventory of run-of-river, reservoir, and pumped-storage sites of 100 MW or more.",
+    image: imgPhilippines,
+    desc: "Nationwide screening of potential run-of-river, reservoir and pumped-storage sites of 100 MW or more, using automated Python and GIS analysis to support renewable energy planning.",
   },
   {
     slug: "vietnam-hydropower-due-diligence",
