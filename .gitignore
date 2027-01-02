@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Research papers for the research-summary skill (often copyrighted, keep private)
+/papers/
