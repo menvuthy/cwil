@@ -118,6 +118,9 @@ export function ArticleSource({ source }) {
       <a href={source.url} target="_blank" rel="noopener noreferrer">
         Read the original paper
       </a>
+      {source.figureCredit && (
+        <p className="article-source-note">{source.figureCredit}</p>
+      )}
       {source.note && <p className="article-source-note">{source.note}</p>}
     </section>
   );

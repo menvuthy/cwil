@@ -64,7 +64,6 @@ export const NEWS = [
         alt: "Drawing from the paper showing mud coming from mountains, travelling along a river and settling in a reservoir, with small drawings of six causes around it.",
         caption:
           "The journey of mud, from the mountains to the reservoir. The small drawings show what affects it: climate, the shape of the land (geomorphology), soil, water flow (hydrology), plants and land cover, and human activity.",
-        credit: "Liu et al. (2026), Nature Sustainability. © The Author(s), under exclusive licence to Springer Nature Limited.",
       },
 
       { type: "heading", text: "What did the researchers find?" },
@@ -92,7 +91,6 @@ export const NEWS = [
         alt: "World map from the paper with coloured dots for reservoirs, from blue for slow filling to dark red for fast filling.",
         caption:
           "How fast each reservoir is filling up. Every dot is a reservoir. Blue ones fill slowly. Dark red ones lose more than 10% of their space every 10 years.",
-        credit: "Liu et al. (2026), Nature Sustainability. © The Author(s), under exclusive licence to Springer Nature Limited.",
       },
 
       { type: "heading", text: "Why do small reservoirs matter?" },
@@ -108,7 +106,6 @@ export const NEWS = [
         alt: "Two world maps from the paper. The map of small reservoirs shows much more red than the map of large reservoirs.",
         caption:
           "Large reservoirs (left) and small reservoirs (right). Redder colours mean faster filling, and the map of small reservoirs is clearly redder.",
-        credit: "Liu et al. (2026), Nature Sustainability. © The Author(s), under exclusive licence to Springer Nature Limited.",
       },
       {
         type: "bars",
@@ -137,7 +134,6 @@ export const NEWS = [
         alt: "World map from the paper with 16 numbered areas where reservoirs fill fastest, including Western USA, the Indus Basin, the Philippines and Indonesia.",
         caption:
           "The 16 areas where reservoirs fill fastest, outlined in purple. Darker red means the researchers are more certain. AU means Australia.",
-        credit: "Liu et al. (2026), Nature Sustainability. © The Author(s), under exclusive licence to Springer Nature Limited.",
       },
 
       { type: "heading", text: "What about Cambodia?" },
@@ -153,7 +149,6 @@ export const NEWS = [
         alt: "World map from the paper showing the share of reservoirs in each river basin that may stop working properly by 2060. The Mekong basin is light blue.",
         caption:
           "The share of reservoirs in each river basin that may stop working properly by 2060. Red means most of them, blue means few. The Mekong basin is light blue. The key with the years 2040 to 2100 belongs to other charts in the paper.",
-        credit: "Liu et al. (2026), Nature Sustainability. © The Author(s), under exclusive licence to Springer Nature Limited.",
       },
       {
         type: "paragraph",
@@ -196,6 +191,8 @@ export const NEWS = [
       journal: "Nature Sustainability",
       details: "9, 1325–1337",
       url: "https://doi.org/10.1038/s41893-026-01859-y",
+      figureCredit:
+        "Figures marked “From the paper” are © The Author(s), under exclusive licence to Springer Nature Limited.",
       note: "CWIL wrote this summary in simple words for general readers. CWIL did not carry out the study, and the authors have not reviewed this summary.",
     },
   },
