@@ -1,6 +1,6 @@
 // List thumbnails (also used for social-share images and Related Projects cards)
 import imgKankai from "../../assets/project/kankai/card.jpg";
-import imgReservoir from "../../assets/research/field/field_3.jpg";
+import imgSarawak from "../../assets/project/sarawak/card.jpg";
 import imgDam from "../../assets/research/field/field_4.jpg";
 import imgClimateProjection from "../../assets/research/field/field_5.jpg";
 import imgSatelliteRain from "../../assets/home-bg/purpose/satelltie_rain.jpg";
@@ -63,14 +63,14 @@ export const PROJECTS = [
   },
   {
     slug: "sarawak-cascade-hydropower",
-    title: "Cascade Hydropower Feasibility Study in Sarawak",
+    title: "Automated Identification of Run-of-River Hydropower Potential in Sarawak",
     page: SarawakHydropower,
     country: "Malaysia",
     year: "2026",
-    theme: "Hydropower",
+    theme: "Hydropower & River Analysis",
     type: "Feasibility Study",
-    image: imgReservoir,
-    desc: "GIS- and Python-based screening of run-of-river hydropower sites in the Balui River Basin.",
+    image: imgSarawak,
+    desc: "GIS- and Python-based screening of the Balui River Basin, combining terrain analysis, flow-duration curves and intake–powerhouse optimization to find promising run-of-river sites.",
   },
   {
     slug: "philippines-hydropower-inventory",
