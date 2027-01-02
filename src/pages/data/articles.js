@@ -11,8 +11,170 @@ import paperFig4a from "../../assets/news/reservoir-sedimentation/paper-fig4a.jp
 import paperExtFig8 from "../../assets/news/reservoir-sedimentation/paper-ext8.jpg";
 import reservoirFill from "../../assets/news/reservoir-sedimentation/how-it-fills.png";
 import reservoirKampingPuoy from "../../assets/news/reservoir-sedimentation/kamping-puoy.jpg";
+import hydropowerTitle from "../../assets/news/reservoir-hydropower/title-dam.jpg";
+import hydropowerDrop from "../../assets/news/reservoir-hydropower/water-drop.png";
+import hydropowerFig1a from "../../assets/news/reservoir-hydropower/paper-fig1a.jpg";
+import hydropowerFig3a from "../../assets/news/reservoir-hydropower/paper-fig3a.jpg";
+import hydropowerFig5c from "../../assets/news/reservoir-hydropower/paper-fig5c.jpg";
 
 export const NEWS = [
+  {
+    id: 15,
+    slug: "dams-without-turbines-hydropower",
+    featured: true,
+    category: "Research Summary",
+    image: hydropowerTitle,
+    date: "January 2, 2027",
+    readTime: "5 min read",
+    title: "Dams Without Turbines Could Add 15% to the World's Hydropower Storage",
+    summary:
+      "Scientists used a new satellite to measure how much energy the world's reservoirs can hold. They found that dams built for other uses, such as watering farms, could add about 15% more in theory, without building new reservoirs.",
+    author: "CWIL Research Team",
+
+    takeaways: [
+      "The world's larger reservoirs could hold about 638 terawatt-hours of energy. This is less than half of an earlier estimate that was mostly based on the height of dams.",
+      "About 22,500 reservoirs are not used to make electricity today. In theory, they could add about 15% to the energy held by reservoirs that are.",
+      "The height that water falls matters as much as the amount of water. Mountain areas have the biggest drops.",
+      "In places with strong wet and dry seasons, including Southeast Asia, this height changes a lot during the year.",
+    ],
+
+    content: [
+      { type: "heading", text: "What is the problem?" },
+      {
+        type: "paragraph",
+        text: "Hydropower makes electricity from falling water. A reservoir, the lake behind a dam, works a little like a battery. It holds water up high, and the energy is ready to use when the water is let down through a turbine, a machine that spins to make electricity.",
+      },
+      {
+        type: "paragraph",
+        text: "How much energy a reservoir holds depends on two things: how much water it has, and how far that water can fall. Scientists call this drop the “hydraulic head”. Many global studies used the height of the dam instead. But the water is usually lower than the top of the dam, and it goes up and down during the year.",
+      },
+      {
+        type: "image",
+        src: hydropowerDrop,
+        wide: true,
+        alt: "Two drawings of a dam holding the same amount of water. The one with the bigger drop to the river below holds more energy.",
+        caption:
+          "The same amount of water holds more energy when it can fall further.",
+        credit: "Illustration: CWIL",
+      },
+
+      { type: "heading", text: "What did the researchers find?" },
+      {
+        type: "paragraph",
+        text: "The team used SWOT, a satellite launched in 2022 by the space agencies of the United States and France. It measures the height of water from space. For 4,025 reservoirs, they compared the water level behind the dam with the river below it during 2024. They then used these results to estimate the drop for 22,363 more reservoirs. All of them are larger than 1 square kilometre.",
+      },
+      {
+        type: "stats",
+        items: [
+          { value: "638 TWh", label: "of energy could be held by the world's larger reservoirs. One TWh (terawatt-hour) is one billion kilowatt-hours" },
+          { value: "32 metres", label: "is the average drop from a reservoir down to the river below" },
+          { value: "8 times", label: "more energy storage in 2020 than in 1960, as more dams were built" },
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "An earlier estimate by the International Energy Agency was about 1,500 TWh. The researchers say the main reason for the gap is that it was based on dam height. In their data, the real drop was only about 65% of the height of the dam on average.",
+      },
+      {
+        type: "image",
+        src: hydropowerFig1a,
+        wide: true,
+        figure: "Figure 1a",
+        alt: "World map from the paper with circles for reservoirs, from white and green for small drops to dark blue for large drops. Dark blue circles are common in southwest China, Turkey, Japan and the Andes.",
+        caption:
+          "How far water can fall at each reservoir, in metres. Dark blue circles have the biggest drops, and are often in mountains. Pale circles have small drops, often on flat land. The small chart, marked (f), shows the same pattern: the drop is usually bigger where the land is steeper.",
+      },
+      {
+        type: "paragraph",
+        text: "The energy that reservoirs can hold grew from about 57 TWh in 1960 to 465 TWh in 2020. At first, countries such as the United States, Canada and Russia led the growth. After 2005, China and Brazil did.",
+      },
+      {
+        type: "image",
+        src: hydropowerFig5c,
+        figure: "Figure 5c",
+        alt: "Bar chart from the paper. Energy storage potential rises from about 57 terawatt-hours in 1960 to about 465 in 2020, with China growing quickly after 2005.",
+        caption:
+          "Growth in the energy that reservoirs can hold, by country. China is purple. The total is lower than 638 TWh because the chart does not include every reservoir.",
+      },
+
+      { type: "heading", text: "Why does it matter?" },
+      {
+        type: "paragraph",
+        text: "Many dams were built to water farms, control floods or supply towns, and have no turbines. The study counts 22,509 reservoirs like this. Together they could hold about 85 TWh, which is 15% of what hydropower reservoirs can hold today.",
+      },
+      {
+        type: "bars",
+        title: "Possible extra energy storage from adding turbines to existing dams",
+        unit: "%",
+        max: 60,
+        items: [
+          { label: "India", value: 48, highlight: true },
+          { label: "United States", value: 38, highlight: true },
+          { label: "World", value: 15 },
+        ],
+        caption:
+          "Compared with the energy that can be held by each place's hydropower reservoirs today. Chart by CWIL, using rounded numbers from Huang et al. (2026).",
+      },
+      {
+        type: "paragraph",
+        text: "New dams can break up rivers, harm nature and force people to move. Using dams that already exist may do less harm. But the 15% is a limit in theory. The real amount will be lower, because not every dam is suitable, and water is also needed for other uses.",
+      },
+
+      { type: "heading", text: "What about Cambodia?" },
+      {
+        type: "paragraph",
+        text: "The paper does not give results for Cambodia. It does give one for the Mekong basin, the whole area that drains into the Mekong River. The average drop there is 54 metres, well above the world average of 32 metres.",
+      },
+      {
+        type: "paragraph",
+        text: "The paper also says that this drop changes strongly with the seasons in Southeast Asia. A bigger change can make a hydropower reservoir harder to run, although it does not directly show how much electricity is made.",
+      },
+      {
+        type: "image",
+        src: hydropowerFig3a,
+        wide: true,
+        figure: "Figure 3a",
+        alt: "World map from the paper with circles showing how much the drop changes during the year. Orange and brown circles, for large changes, are common in India, China, Turkey and mainland Southeast Asia.",
+        caption:
+          "How much the drop changed during 2024, in metres. White and yellow circles changed little. Orange and brown circles changed by more than 10 metres.",
+      },
+      {
+        type: "paragraph",
+        text: "In our view, a high average for the Mekong does not mean that every dam there is a good place for turbines. Many of Cambodia's farm reservoirs are on flat land, where the drop is small. Each one would need its own study, and water for rice, fish and homes should be considered first.",
+      },
+
+      { type: "heading", text: "What can be done?" },
+      {
+        type: "list",
+        items: [
+          { title: "Look at existing dams first.", text: "Check which ones could safely make electricity before planning new ones." },
+          { title: "Study each site.", text: "The researchers say that engineering, cost and the environment all need careful checks." },
+          { title: "Measure the water, not just the dam.", text: "Real water levels give a better picture than the height of the dam." },
+          { title: "Keep watching from space.", text: "More years of data, from several satellites, would show how dry and wet years change the results." },
+        ],
+      },
+      {
+        type: "callout",
+        title: "How sure are these numbers?",
+        text: "They are estimates, and some are very uncertain. The world total could be about 219 TWh higher or lower than 638. For dams without turbines, the estimate is 85 TWh, give or take 82, so the true amount could be close to zero or almost twice as big. The study covers only one year. It also assumes that half of the water in each reservoir can be used to make electricity.",
+      },
+    ],
+
+    source: {
+      authors: "Huang, L., Song, C., Liu, K. et al.",
+      researchBy: "Huang et al.",
+      year: 2026,
+      title:
+        "Global Estimate of Reservoir Hydropower Storage Potential Based on SWOT Observations",
+      journal: "Earth's Future",
+      details: "14, e2026EF008836",
+      url: "https://doi.org/10.1029/2026EF008836",
+      figureCredit:
+        "Figures marked “From the paper” are © 2026 The Author(s), used under the CC BY 4.0 licence (creativecommons.org/licenses/by/4.0). Each is one part cut from the full figure, with nothing else changed.",
+      note: "CWIL wrote this summary in simple words for general readers. CWIL did not carry out the study, and the authors have not reviewed this summary.",
+    },
+  },
+
   {
     id: 14,
     slug: "small-reservoirs-filling-with-mud",
