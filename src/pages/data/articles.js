@@ -3,7 +3,7 @@ import field1 from "../../assets/research/field/field_1.jpg";
 import field2 from "../../assets/research/field/field_2.jpg";
 import field3 from "../../assets/research/field/field_3.jpg";
 import field4 from "../../assets/project/field_2.png";
-import reservoirTitleMap from "../../assets/news/reservoir-sedimentation/title-map.jpg";
+import reservoirTitleMap from "../../assets/news/reservoir-sedimentation/title-reservoirs.jpg";
 import paperFig1b from "../../assets/news/reservoir-sedimentation/paper-fig1b.jpg";
 import paperFig2a from "../../assets/news/reservoir-sedimentation/paper-fig2a.jpg";
 import paperFig3ab from "../../assets/news/reservoir-sedimentation/paper-fig3ab.jpg";
@@ -354,7 +354,7 @@ export const NEWS = [
       details: "9, 1325–1337",
       url: "https://doi.org/10.1038/s41893-026-01859-y",
       figureCredit:
-        "Figures marked “From the paper” are © The Author(s), under exclusive licence to Springer Nature Limited.",
+        "Figures marked “From the paper” are © The Author(s), under exclusive licence to Springer Nature Limited. The title background is part of Figure 1b, darkened behind the title.",
       note: "CWIL wrote this summary in simple words for general readers. CWIL did not carry out the study, and the authors have not reviewed this summary.",
     },
   },
